@@ -41,7 +41,14 @@ export default function Library({ builtin, snapshot, icons }: Props) {
       })
       .then(data => {
         if (!controller.signal.aborted && JSON.stringify(data) !== JSON.stringify(snapshot)) {
-          setLessons([...builtin, ...importedLessons(data, builtin)])
+          // A cached feed may predate description support. Preserve snapshot descriptions
+          // for videos that still appear in the feed.
+          const cachedDescriptions = new Map(importedLessons(snapshot, builtin).map(video => [video.id, video.description]))
+          const videos = importedLessons(data, builtin).map(video => ({
+            ...video,
+            description: video.description ?? cachedDescriptions.get(video.id),
+          }))
+          setLessons([...builtin, ...videos])
         }
       })
       .catch(() => { /* Keep the prebuilt lessons when the CDN is unreachable. */ })

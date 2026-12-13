@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
   openGraph: {
     title: 'Curio — Student video library',
-    description: 'Explore handpicked lessons, short videos and quick quizzes.',
+    description: 'Explore handpicked videos for curious minds.',
     url: '/',
     images: ['/img/hole.jpg'],
   },
   icons: { icon: '/curio.svg' },
-  description: 'Explore handpicked lessons, short videos and quick quizzes across eight subjects.',
+  description: 'Watch handpicked videos on science, practical skills, history and more.',
 }
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <html lang="en"><body>{children}</body></html>

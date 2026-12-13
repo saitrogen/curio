@@ -5,3 +5,17 @@
 # Starter playlist — 3Blue1Brown, Essence of calculus
 Math | https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr
 # Commit changes for an immediate sync. Existing playlists refresh every six hours.
+
+# Hands-on projects and practical skills
+Life skills | https://youtu.be/zAFcV7zuUDA
+Build & experiment | https://youtu.be/6fLh8eswOn0
+Build & experiment | https://youtu.be/RStgV8mA-gA
+Build & experiment | https://youtu.be/qE7dYhpI_bI
+Design & curiosity | https://youtu.be/pUF5esTscZI
+
+# Talks for older teens
+Entrepreneurship · older teens | https://youtu.be/z1iF1c8w5Lg
+Entrepreneurship · older teens | https://youtu.be/Th8JoIan4dg
+Learning science · older teens | https://youtu.be/ddq8JIMhz7c
+Learning science · older teens | https://youtu.be/Ze2pc6NwsHQ
+Learning science · older teens | https://youtu.be/gM95HHI4gLk

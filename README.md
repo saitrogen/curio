@@ -1,6 +1,6 @@
 # [Curio](https://curio-student.pages.dev/)
 
-A student video library with a finite discovery feed, short lessons, bookmarks and quizzes. Three original 20-second lessons and a NASA visualization play locally. Other videos play through YouTube.
+A student video library with a finite discovery feed, short lessons, bookmarks and watch history. Three original 20-second lessons and a NASA visualization play locally. Other videos play through YouTube.
 
 ## Add a playlist or video
 
@@ -19,17 +19,17 @@ This repository is **public**. Only add links intended for everyone. Unlisted li
 
 ## Deployment and development
 
-Cloudflare Pages builds the main branch using Node 22 and `npm run build`, then serves the Next.js static export in `out/`. The production site includes a catalog snapshot and checks the public GitHub catalog through jsDelivr on page load. This keeps playlist sync independent of Cloudflare rebuilds. The workflow requests a CDN refresh after a catalog commit. Propagation can take several hours if that request fails. A failed fetch leaves the built-in snapshot usable. Local builds and forks use their own snapshot. For code changes, check the Pages deployment status and retry from the dashboard if the Git event did not trigger a build. The playlist job uses GitHub Actions, independent of visits. Searches, bookmarks and quiz results stay in the browser. There are no request-time Next.js functions or database calls.
+Cloudflare Pages builds the main branch using Node 22 and `npm run build`, then serves the Next.js static export in `out/`. The production site includes a catalog snapshot and checks the public GitHub catalog through jsDelivr on page load. This keeps playlist sync independent of Cloudflare rebuilds. The workflow requests a CDN refresh after a catalog commit. Propagation can take several hours if that request fails. A failed fetch leaves the built-in snapshot usable. Local builds and forks use their own snapshot. For code changes, check the Pages deployment status and retry from the dashboard if the Git event did not trigger a build. The playlist job uses GitHub Actions, independent of visits. Searches, bookmarks and watch history stay in the browser. There are no request-time Next.js functions or database calls.
 
 Use Node 22 or newer and run `npm ci`, then `npm run dev`. For local playlist sync, use Python 3.12 with `python -m pip install --require-hashes -r requirements.txt` and run `python scripts/import_playlist.py --sync`. Validate with `npm run check`, `npm run build` and `python -m unittest discover -s tests`.
 
-Shorts includes clips up to three minutes and direct Shorts links. Imported videos get a reflection prompt. Curio’s original and handpicked lessons have individual quizzes. Imported metadata is displayed as plain text.
+Shorts includes clips up to three minutes and direct Shorts links. Imported metadata is displayed as plain text.
 
 ## What is included
 
-The shell, fonts, built-in images, quizzes and NASA clip are served locally. The 23 handpicked YouTube videos use YouTube privacy-enhanced embeds when opened and include direct links. YouTube can still show advertising, related content or external links. Availability depends on the viewer's network and region. Each handpicked YouTube title and channel was checked against public metadata. Display titles are edited for readability, lengths are estimates, and some artwork is illustrative. The full lessons have not been reviewed for grade suitability.
+The shell, fonts, built-in images and NASA clip are served locally. The 23 handpicked YouTube videos use YouTube privacy-enhanced embeds when opened and include direct links. YouTube can still show advertising, related content or external links. Availability depends on the viewer's network and region. Each handpicked YouTube title and channel was checked against public metadata. Display titles are edited for readability, lengths are estimates, and some artwork is illustrative. The full lessons have not been reviewed for grade suitability.
 
-Saved video IDs, opened lessons and successful quizzes are stored in the current browser under curio1. Opening a lesson adds it to History even when playback fails. No completion or viewing duration is inferred. Anyone sharing that browser profile can see that information. Clearing site data resets it.
+Saved video IDs and opened videos are stored in the current browser under curio1. Opening a lesson adds it to History even when playback fails. No completion or viewing duration is inferred. Anyone sharing that browser profile can see that information. Clearing site data resets it.
 
 ## Expanding the library
 
@@ -37,13 +37,12 @@ Saved video IDs, opened lessons and successful quizzes are stored in the current
 
 1. Collect lesson candidates from [TED-Ed](https://ed.ted.com/), [NASA’s Scientific Visualization Studio](https://svs.gsfc.nasa.gov/), teacher nominations and subject directories such as [Topicplay](https://github.com/topicplay/YouTubeList). A channel listing is a discovery lead.
 2. Record the original URL, intended ages, subject and specific learning objective. Deduplicate by video ID. Watch the lesson, verify evidence, note disputed claims and check caption quality and embedding on the intended network before classroom use.
-3. Write a question a student can answer using the lesson. Supply two plausible distractors and an explanation. Ask a second reviewer to check the answer against the video.
-4. Add one row to app/catalog.js following its column comment. Put the correct answer first. Curio shuffles all three at display time. Use a licensed JPG in public/img or update the SVG list in app/Curio.tsx. Add new subject icons and colors to the topicStyles object.
-5. Check the small-screen layout, the original source link, playback, quiz and saved state. Recheck videos periodically for restrictions or removals. Prioritize gaps in subjects and teacher recommendations when scheduling featured picks.
+3. Add a link to playlists.txt or add one row to app/catalog.js for a handpicked video. Use a licensed JPG in public/img or update the SVG list in app/Curio.tsx. Add new subject icons and colors to the topicStyles object.
+4. Check the small-screen layout, the original source link, playback and saved state. Recheck videos periodically for restrictions or removals. Prioritize gaps in subjects and teacher recommendations when scheduling featured picks.
 
 ## Credits
 
-NASA’s Goddard Space Flight Center / Jeremy Schnittman supplied the [black hole visualization and stills](https://svs.gsfc.nasa.gov/13326/). Curio uses a cropped silent WebM conversion with original English teaching captions. The NASA source is linked from the player. The course creators own their respective YouTube videos. Curio supplies the editorial text, quiz questions and math, neural network and phage diagrams. Manrope and Lucide license files are in public/.
+NASA’s Goddard Space Flight Center / Jeremy Schnittman supplied the [black hole visualization and stills](https://svs.gsfc.nasa.gov/13326/). Curio uses a cropped silent WebM conversion with original English teaching captions. The NASA source is linked from the player. The course creators own their respective YouTube videos. Curio supplies the editorial text and math, neural network and phage diagrams. Manrope and Lucide license files are in public/.
 
 ### Unsplash illustration sources
 - [stars](https://images.unsplash.com/photo-1462331940025-496dfbfc7564)

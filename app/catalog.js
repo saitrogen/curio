@@ -25,3 +25,5 @@ const lessons=[
 ["nasa","What Does a Black Hole Look Like?","NASA Goddard","Space",0.4,"hole","Look for the arcs above and below the shadow. They show light from the far side of a flat disk of hot gas.","Why does a flat disk appear to curve above the black hole?","Gravity bends the path of light|The disk folds itself in half|The black hole has a solid glowing surface","Gravitational lensing redirects light from behind the black hole toward the observer."],
 ["GEmuEWjHr5c","The Most Persistent Myth","Veritasium","Science",18,"study","Examine the evidence behind matching lessons to learning styles.","How could we test a learning strategy?","Compare results on the same task under controlled conditions|Count likes|Ask only who enjoyed it","Enjoyment matters, but measuring learning requires evidence of what students retained or can do."]
 ].map(([id,title,channel,topic,min,img,goal,q,choices,why])=>({id,title,channel,topic,min,img,goal,q,choices:choices.split('|'),why}))
+
+export default lessons

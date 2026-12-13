@@ -1,4 +1,4 @@
-@font-face{font-family:Manrope;src:url(font.ttf)}
+@font-face{font-family:Manrope;src:url(/font.ttf);font-display:swap}
 *{box-sizing:border-box}
 :root{color-scheme:dark;--accent:#ff7045;--muted:#a8a8b2;--line:#303035}
 body{margin:0;background:#101012;color:#f8f8fa;font:500 15px Manrope,sans-serif}

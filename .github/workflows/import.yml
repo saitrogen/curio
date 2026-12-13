@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
     paths: [playlists.txt]
+  schedule:
+    - cron: '17 */6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -26,7 +28,16 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install --require-hashes -r requirements.txt
       - run: python -m unittest discover -s tests -v
-      - run: python scripts/import_playlist.py --sync
+      - name: Refresh public YouTube metadata
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          if [ -n "$YOUTUBE_API_KEY" ]; then
+            echo 'Using YouTube Data API v3'
+          else
+            echo 'No API key configured. Using the public metadata fallback.'
+          fi
+          python scripts/import_playlist.py --sync
       - run: node check.mjs
       - name: Commit catalog if changed
         env:

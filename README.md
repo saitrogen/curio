@@ -1,4 +1,4 @@
-# Curio
+# [Curio](https://curio-student.pages.dev/)
 
 A student video library with a finite discovery feed, short lessons, bookmarks and quizzes. Three original 20-second lessons and a NASA visualization play locally. Other videos play through YouTube.
 
@@ -6,11 +6,22 @@ A student video library with a finite discovery feed, short lessons, bookmarks a
 
 1. [Edit playlists.txt](https://github.com/saitrogen/curio/edit/main/playlists.txt) on GitHub. Add a new line with a public YouTube playlist, video or Shorts link. You can put a subject before the link, for example `Science | https://youtu.be/9iMGFqMmUFs`.
 2. Click **Commit changes** on main. [Sync YouTube lessons](https://github.com/saitrogen/curio/actions/workflows/import.yml) reads the links, skips duplicate IDs and commits the generated catalog in `app/imports.json` if it changed. Check the run for errors. Only metadata is imported.
-3. If you change the contents of an existing YouTube playlist without editing the file, choose **Run workflow** on main. Remove a line and commit to remove its imports on the next successful sync. Built-in lessons are preserved. The first source wins when two topics include the same video.
+3. GitHub also checks the linked playlists every six hours, at 00:17, 06:17, 12:17 and 18:17 UTC. Choose **Run workflow** on main to refresh immediately. Scheduled runs may be delayed. GitHub can suspend schedules after 60 days of inactivity in public repositories. Remove a line and commit to remove its imports on the next successful sync. Built-in lessons are preserved. The first source wins when two topics include the same video.
 
 This repository is **public**. Only add links intended for everyone. Unlisted links would become public here. Do not add private links, cookies or keys. Private playlists are unsupported. YouTube may restrict automated requests and some videos cannot be embedded. A failed import leaves the previous GitHub catalog in place.
 
-The action updates the repository. A separate checkout needs a pull or redeployment to show the new data. The site is a static app in `app/`. To run it locally, use `python -m http.server 3000 -d app` and visit http://localhost:3000. To sync locally install Python 3.12, run `python -m pip install --require-hashes -r requirements.txt`, then `python scripts/import_playlist.py --sync`. Validate with `node check.mjs` and `python -m unittest discover -s tests`.
+## YouTube Data API
+
+1. Create or select a Google Cloud project and [enable YouTube Data API v3](https://console.cloud.google.com/apis/library/youtube.googleapis.com).
+2. Go to [Credentials](https://console.cloud.google.com/apis/credentials), choose **Create credentials → API key** and select **Restrict key**. Under API restrictions, allow only **YouTube Data API v3**. GitHub-hosted runners use changing IP addresses. Leave application restrictions at None for this setup.
+3. Add a [repository Actions secret](https://github.com/saitrogen/curio/settings/secrets/actions/new) named `YOUTUBE_API_KEY`. Paste the key into Secret and click **Add secret**. Keep the value out of source control, Cloudflare and client-side variables.
+4. Run [Sync YouTube lessons](https://github.com/saitrogen/curio/actions/workflows/import.yml) on main. The metadata step logs the selected provider without printing the key. The keyless fallback runs only when the secret is absent. An API failure keeps the previous catalog intact.
+
+## Deployment and development
+
+Cloudflare Pages builds the main branch using Node 22 and `npm run build`, then serves the Next.js static export in `out/`. Updated imports trigger a new build. The playlist job uses GitHub Actions, independent of visits. Searches, bookmarks and quiz results stay in the browser. There are no request-time Next.js functions or database calls.
+
+Use Node 22 or newer and run `npm ci`, then `npm run dev`. For local playlist sync, use Python 3.12 with `python -m pip install --require-hashes -r requirements.txt` and run `python scripts/import_playlist.py --sync`. Validate with `npm run check`, `npm run build` and `python -m unittest discover -s tests`.
 
 Shorts includes clips up to three minutes and direct Shorts links. Imported videos get a reflection prompt. Curio’s original and handpicked lessons have individual quizzes. Imported metadata is displayed as plain text.
 
@@ -27,12 +38,12 @@ Saved video IDs, opened lessons and successful quizzes are stored in the current
 1. Collect lesson candidates from [TED-Ed](https://ed.ted.com/), [NASA’s Scientific Visualization Studio](https://svs.gsfc.nasa.gov/), teacher nominations and subject directories such as [Topicplay](https://github.com/topicplay/YouTubeList). A channel listing is a discovery lead.
 2. Record the original URL, intended ages, subject and specific learning objective. Deduplicate by video ID. Watch the lesson, verify evidence, note disputed claims and check caption quality and embedding on the intended network before classroom use.
 3. Write a question a student can answer using the lesson. Supply two plausible distractors and an explanation. Ask a second reviewer to check the answer against the video.
-4. Add one row to app/catalog.js following its column comment. Put the correct answer first. Curio shuffles all three at display time. Use a licensed JPG in app/img or update the SVG list in main.js. Add new subject icons and colors to the topics object.
+4. Add one row to app/catalog.js following its column comment. Put the correct answer first. Curio shuffles all three at display time. Use a licensed JPG in public/img or update the SVG list in app/Curio.tsx. Add new subject icons and colors to the topicStyles object.
 5. Check the small-screen layout, the original source link, playback, quiz and saved state. Recheck videos periodically for restrictions or removals. Prioritize gaps in subjects and teacher recommendations when scheduling featured picks.
 
 ## Credits
 
-NASA’s Goddard Space Flight Center / Jeremy Schnittman supplied the [black hole visualization and stills](https://svs.gsfc.nasa.gov/13326/). Curio uses a cropped silent WebM conversion with original English teaching captions. The NASA source is linked from the player. The course creators own their respective YouTube videos. Curio supplies the editorial text, quiz questions and math, neural network and phage diagrams. Manrope and Lucide license files are in app/.
+NASA’s Goddard Space Flight Center / Jeremy Schnittman supplied the [black hole visualization and stills](https://svs.gsfc.nasa.gov/13326/). Curio uses a cropped silent WebM conversion with original English teaching captions. The NASA source is linked from the player. The course creators own their respective YouTube videos. Curio supplies the editorial text, quiz questions and math, neural network and phage diagrams. Manrope and Lucide license files are in public/.
 
 ### Unsplash illustration sources
 - [stars](https://images.unsplash.com/photo-1462331940025-496dfbfc7564)

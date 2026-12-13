@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import re
 import subprocess
@@ -114,6 +115,131 @@ def _author(video_id: str) -> str:
     return "YouTube"
 
 
+def _api_request(endpoint: str, params: dict, api_key: str) -> dict:
+    """Call Data API v3 and keep credentials out of errors and logs."""
+    query = urlencode({**params, "key": api_key})
+    request_url = f"https://www.googleapis.com/youtube/v3/{endpoint}?{query}"
+    try:
+        with urlopen(request_url, timeout=20) as response:
+            payload = json.load(response)
+    except Exception as exc:
+        # urllib exceptions can contain the full URL, including the API key.
+        status = getattr(exc, "code", None)
+        suffix = f" (HTTP {status})" if isinstance(status, int) else ""
+        raise ImportError(f"YouTube Data API request failed{suffix}") from None
+    if not isinstance(payload, dict):
+        raise ImportError("YouTube Data API returned an invalid response")
+    if "error" in payload:
+        code = payload.get("error", {}).get("code") if isinstance(payload["error"], dict) else None
+        suffix = f" (HTTP {code})" if isinstance(code, int) else ""
+        raise ImportError(f"YouTube Data API request failed{suffix}")
+    return payload
+
+
+def _duration_seconds(value: str) -> int:
+    """Parse a YouTube ISO 8601 duration into whole seconds."""
+    match = re.fullmatch(
+        r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?)?", value
+    )
+    if not match or not any(match.groups()):
+        raise ImportError("YouTube Data API returned an invalid video duration")
+    days, hours, minutes, seconds = match.groups()
+    return int(float(days or 0) * 86400 + float(hours or 0) * 3600 + float(minutes or 0) * 60 + float(seconds or 0))
+
+
+def _api_playlist_lessons(playlist_id: str, topic: str, api_key: str) -> list[dict]:
+    """Fetch playlist pages, then hydrate accessible video details in batches."""
+    ids = []
+    page_token = None
+    seen_tokens = set()
+    while True:
+        params = {"part": "snippet,contentDetails", "playlistId": playlist_id, "maxResults": 50}
+        if page_token:
+            params["pageToken"] = page_token
+        page = _api_request("playlistItems", params, api_key)
+        items = page.get("items", [])
+        if not isinstance(items, list):
+            raise ImportError("YouTube Data API returned an invalid playlist page")
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            resource = item.get("contentDetails", {}).get("videoId") if isinstance(item.get("contentDetails"), dict) else None
+            if resource is None and isinstance(item.get("snippet"), dict):
+                rid = item["snippet"].get("resourceId")
+                resource = rid.get("videoId") if isinstance(rid, dict) else None
+            if isinstance(resource, str) and VIDEO_ID_RE.fullmatch(resource):
+                ids.append(resource)
+        page_token = page.get("nextPageToken")
+        if not page_token:
+            break
+        if not isinstance(page_token, str) or page_token in seen_tokens:
+            raise ImportError("YouTube Data API returned an invalid pagination token")
+        seen_tokens.add(page_token)
+    ids = list(dict.fromkeys(ids))
+    if not ids:
+        raise ImportError("Playlist contains no readable videos")
+
+    lessons = []
+    for start in range(0, len(ids), 50):
+        batch_ids = ids[start:start + 50]
+        response = _api_request("videos", {
+            "part": "snippet,contentDetails,status", "id": ",".join(batch_ids),
+        }, api_key)
+        videos = response.get("items", [])
+        if not isinstance(videos, list):
+            raise ImportError("YouTube Data API returned invalid video details")
+        for video in videos:
+            if not isinstance(video, dict):
+                continue
+            status = video.get("status", {})
+            snippet = video.get("snippet", {})
+            details = video.get("contentDetails", {})
+            if not isinstance(status, dict) or not isinstance(snippet, dict) or not isinstance(details, dict):
+                continue
+            # Unavailable/private/deleted items often do not appear in videos.list at all.
+            if status.get("privacyStatus") not in {"public", "unlisted"} or status.get("embeddable") is False:
+                continue
+            video_id = video.get("id")
+            title = snippet.get("title")
+            channel = snippet.get("channelTitle")
+            if not isinstance(video_id, str) or video_id not in batch_ids:
+                continue
+            if not isinstance(title, str) or not title.strip() or title in {"[Private video]", "[Deleted video]"}:
+                continue
+            if not isinstance(channel, str) or not channel.strip():
+                continue
+            duration = details.get("duration")
+            seconds = _duration_seconds(duration) if isinstance(duration, str) else None
+            lessons.append({
+                "id": video_id,
+                "title": title.strip(),
+                "channel": channel.strip(),
+                "seconds": seconds,
+                "topic": topic,
+                "short": seconds is not None and seconds <= 180,
+            })
+    return lessons
+
+
+def _api_video_lesson(video_id: str, topic: str, api_key: str, explicit_shorts: bool = False) -> dict:
+    response = _api_request("videos", {
+        "part": "snippet,contentDetails,status", "id": video_id,
+    }, api_key)
+    videos = response.get("items", [])
+    if not isinstance(videos, list) or not videos:
+        raise ImportError(f"Video {video_id} is unavailable through YouTube Data API")
+    video = videos[0]
+    snippet, details, status = video.get("snippet", {}), video.get("contentDetails", {}), video.get("status", {})
+    if (not all(isinstance(part, dict) for part in (snippet, details, status))
+            or status.get("privacyStatus") not in {"public", "unlisted"}
+            or status.get("embeddable") is False):
+        raise ImportError(f"Video {video_id} is unavailable through YouTube Data API")
+    duration = details.get("duration")
+    seconds = _duration_seconds(duration) if isinstance(duration, str) else None
+    info = {"id": video_id, "title": snippet.get("title"), "channel": snippet.get("channelTitle"), "duration": seconds}
+    return _lesson(info, topic, explicit_shorts)
+
+
 def _lesson(info: dict, topic: str, explicit_shorts: bool = False) -> dict:
     video_id = info.get("id")
     title = info.get("title")
@@ -140,7 +266,7 @@ def _lesson(info: dict, topic: str, explicit_shorts: bool = False) -> dict:
     }
 
 
-def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "") -> list[dict]:
+def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "", api_key: str | None = None) -> list[dict]:
     topic = topic.strip()
     if not topic or len(topic) > 80 or any(ord(c) < 32 for c in topic):
         raise ImportError("Topic must be 1–80 printable characters")
@@ -156,14 +282,18 @@ def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "") -> 
         kind, canonical, _ = validate_url(playlist_url)
         if kind != "playlist":
             raise ImportError("playlist_url must be a YouTube playlist URL")
-        info = _run_ytdlp(canonical)
-        entries = info.get("entries")
-        if not isinstance(entries, list) or not entries:
-            raise ImportError("Playlist contains no readable videos")
-        candidates = [_lesson(entry, topic) for entry in entries
-                      if isinstance(entry, dict) and entry.get("availability") not in
-                      {"private", "premium_only", "subscriber_only", "needs_auth"}
-                      and entry.get("title") not in {"[Private video]", "[Deleted video]"}]
+        if api_key:
+            playlist_id = parse_qs(urlsplit(canonical).query).get("list", [""])[0]
+            candidates = _api_playlist_lessons(playlist_id, topic, api_key)
+        else:
+            info = _run_ytdlp(canonical)
+            entries = info.get("entries")
+            if not isinstance(entries, list) or not entries:
+                raise ImportError("Playlist contains no readable videos")
+            candidates = [_lesson(entry, topic) for entry in entries
+                          if isinstance(entry, dict) and entry.get("availability") not in
+                          {"private", "premium_only", "subscriber_only", "needs_auth"}
+                          and entry.get("title") not in {"[Private video]", "[Deleted video]"}]
         if not candidates:
             raise ImportError("Playlist contains no accessible videos")
     else:
@@ -171,7 +301,11 @@ def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "") -> 
             kind, canonical, explicit_shorts = validate_url(url)
             if kind != "video":
                 raise ImportError("Playlist links cannot be mixed with video URLs")
-            candidates.append(_lesson(_run_ytdlp(canonical), topic, explicit_shorts))
+            if api_key:
+                video_id = parse_qs(urlsplit(canonical).query)["v"][0]
+                candidates.append(_api_video_lesson(video_id, topic, api_key, explicit_shorts))
+            else:
+                candidates.append(_lesson(_run_ytdlp(canonical), topic, explicit_shorts))
 
     existing = _load_imports()
     seen = _catalog_ids() | {row["id"] for row in existing}
@@ -195,6 +329,7 @@ def sync(source: Path = ROOT / "playlists.txt") -> int:
     """Build a fresh catalog, leaving the last successful sync intact on failure."""
     global IMPORTS_PATH
     target = IMPORTS_PATH
+    api_key = os.environ.get("YOUTUBE_API_KEY", "").strip() or None
     with tempfile.TemporaryDirectory(dir=target.parent) as tmp:
         try:
             IMPORTS_PATH = Path(tmp) / "imports.json"
@@ -209,9 +344,9 @@ def sync(source: Path = ROOT / "playlists.txt") -> int:
                 try:
                     kind, _, _ = validate_url(link.strip())
                     if kind == "playlist":
-                        import_lessons(topic, playlist_url=link)
+                        import_lessons(topic, playlist_url=link, api_key=api_key)
                     else:
-                        import_lessons(topic, video_urls=link)
+                        import_lessons(topic, video_urls=link, api_key=api_key)
                 except ImportError as exc:
                     raise ImportError(f"playlists.txt line {number}: {exc}") from exc
             count = len(_load_imports())

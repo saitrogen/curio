@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+<radialGradient id="sea"><stop stop-color="#3293b0"/><stop offset="1" stop-color="#0b1944"/></radialGradient>
+<g id="p" stroke="#ffe8a8" stroke-width="5" stroke-linejoin="round" fill="none">
+<path d="M0 68V180" stroke-width="23" stroke="#cb5a35"/>
+<path d="M-15 95h30m-30 12h30m-30 12h30m-30 12h30m-30 12h30m-30 12h30m-30 12h30"/>
+<path d="M0 177L-65 151 -97 220M0 177L65 151 97 220M0 177L-27 165 -37 242M0 177L27 165 37 242"/>
+<path fill="#ff9254" d="M0 -70L61 -35V35L0 70 -61 35V-35Z"/><path d="M0 -70L-61 35H61ZM-61 -35H61L0 70Z" fill="#e75d45"/>
+</g></defs><rect width="640" height="360" fill="url(#sea)"/>
+<use href="#p" transform="translate(81 74) rotate(-27) scale(.55)" opacity=".45"/>
+<use href="#p" transform="translate(526 182) rotate(-18) scale(.68)" opacity=".7"/>
+<use href="#p" transform="translate(362 102) rotate(26)"/>
+</svg>

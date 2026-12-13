@@ -1,0 +1,6 @@
+# Add one public YouTube share link per line. Everything in this file is public.
+# Optionally put the subject before a | symbol. Lines starting with # are ignored.
+# Example single video
+# Science | https://youtu.be/9iMGFqMmUFs
+# Starter playlist — 3Blue1Brown, Essence of calculus
+Math | https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr

@@ -109,7 +109,7 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
     </div></header>
     <main className="wrap">
       <section id="hero" aria-label="Featured videos">{home && hero && <>
-        {hero.img === 'hole' && <img className="sky" src="/img/galaxy.jpg" alt=""/>}<img className={`art ${hero.img || ''}`} src={thumb(hero)} alt=""/><div className="shade"/>
+        {hero.img === 'hole' && <img className="sky" src="/img/galaxy.jpg" alt=""/>}<img fetchPriority="high" className={`art ${hero.img || ''}`} src={thumb(hero)} alt=""/><div className="shade"/>
         <div className="copy"><div className="kicker"><Icon name="Sparkles"/>Featured pick</div><h1>{hero.title}</h1><div className="meta">{hero.channel} · <span><Icon name="Clock3"/> {duration(hero)}</span></div><div className="actions"><button className="primary" onClick={() => openLesson(hero)}><Icon name="Play"/> Watch now</button><Bookmark lesson={hero} big/></div></div>
         <div className="dots">{featured.map((l, i) => <button key={l.id} aria-label={`Featured video ${i + 1}`} onClick={() => setSlide(i)} className={slide === i ? 'active' : ''}/>)}</div>
         <div className="arrows"><button aria-label="Previous pick" onClick={() => setSlide((slide + featured.length - 1) % featured.length)}><Icon name="ChevronLeft"/></button><button aria-label="Next pick" onClick={() => setSlide((slide + 1) % featured.length)}><Icon name="ChevronRight"/></button></div>

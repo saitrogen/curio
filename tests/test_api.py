@@ -16,6 +16,36 @@ def response(data):
 
 
 class DataApiTests(unittest.TestCase):
+    def test_channel_url_resolves_uploads_and_caps_video_lookup(self):
+        kind, canonical, _ = importer.validate_url("https://www.youtube.com/@Teacher/videos?view=0")
+        self.assertEqual((kind, canonical), ("channel", "https://www.youtube.com/@Teacher"))
+
+        def api_reply(endpoint, params, key):
+            if endpoint == "channels":
+                self.assertEqual(params["forHandle"], "@Teacher")
+                return {"items": [{"contentDetails": {"relatedPlaylists": {"uploads": "UUabcdefgh1234567890ABCD"}}}]}
+            if endpoint == "playlistItems":
+                self.assertEqual(params["maxResults"], 8)
+                return {"items": [{"contentDetails": {"videoId": f"{n:011d}"}} for n in range(12)],
+                        "nextPageToken": "more"}
+            self.assertEqual(endpoint, "videos")
+            ids = params["id"].split(",")
+            self.assertEqual(len(ids), 8)
+            return {"items": [
+                {"id": vid, "snippet": {"title": "Lesson", "channelTitle": "Teacher",
+                    "channelId": "UCabcdefgh1234567890ABCD",
+                    "liveBroadcastContent": "upcoming" if index == 1 else "none"},
+                 "contentDetails": {"duration": "PT5M"},
+                 "status": {"privacyStatus": "unlisted" if index == 2 else "public", "embeddable": True}}
+                for index, vid in enumerate(ids)
+            ]}
+
+        with patch.object(importer, "_api_request", side_effect=api_reply) as api:
+            lessons = importer._api_channel_lessons(canonical, "Science", "key")
+        self.assertEqual(api.call_count, 3)
+        self.assertEqual(len(lessons), 6)
+        self.assertEqual(lessons[0]["channel_id"], "UCabcdefgh1234567890ABCD")
+
     def test_api_playlist_paginates_batches_and_excludes_unavailable(self):
         ids = [f"{n:011d}" for n in range(1, 52)]
         page1 = {"items": [{"contentDetails": {"videoId": vid}} for vid in ids[:50]], "nextPageToken": "next"}

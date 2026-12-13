@@ -1,23 +1,25 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { channelKey, channelLinks, featuredChannels } from './channels';
 
 export type Lesson = {
   id: string; title: string; channel: string; topic: string; min: number | null;
   img?: string; goal?: string;
   description?: string;
+  channelId?: string;
   short?: boolean; local?: boolean; imported?: boolean;
 };
 type Props = { lessons: Lesson[]; icons: Record<string, string> };
 type Store = { saved: string[]; history: string[] };
-type Page = 'Discover' | 'Shorts' | 'Saved' | 'History';
+type Page = 'Discover' | 'Shorts' | 'Channels' | 'Saved' | 'History';
 const initial: Store = { saved: [], history: [] };
 const topicStyles: Record<string, [string, string]> = {
   Science: ['Atom', '#63d6bc'], Math: ['Calculator', '#9cafff'], History: ['Landmark', '#ffbd75'],
   Space: ['Orbit', '#c59aff'], Technology: ['Cpu', '#6acdfb'], Economics: ['ChartNoAxesCombined', '#a5dc8a'],
   Humanities: ['BookOpen', '#fea5bc'], 'Life skills': ['Lightbulb', '#e6d86e'],
 };
-const views: Record<Page, string> = { Discover: 'Compass', Shorts: 'Clapperboard', Saved: 'Bookmark', History: 'History' };
+const views: Record<Page, string> = { Discover: 'Compass', Shorts: 'Clapperboard', Channels: 'BookOpen', Saved: 'Bookmark', History: 'History' };
 const duration = (lesson: Lesson) => lesson.min == null ? 'YouTube' : lesson.min < 1 ? `${Math.round(lesson.min * 60)} sec` : `${Math.ceil(lesson.min)} min`;
 const isShort = (lesson: Lesson) => lesson.short || (lesson.min != null && lesson.min <= 3);
 const safeId = (lesson: Lesson) => lesson.id === 'nasa' || (lesson.local ? /^[\w-]+$/.test(lesson.id) : /^[\w-]{11}$/.test(lesson.id));
@@ -44,6 +46,7 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
   const [store, setStore] = useState<Store>(initial);
   const [ready, setReady] = useState(false);
   const [page, setPage] = useState<Page>('Discover');
+  const [activeChannel, setActiveChannel] = useState<string | null>(null);
   const [showFeed, setShowFeed] = useState(false);
   const [activeShort, setActiveShort] = useState(0);
   const [playingShort, setPlayingShort] = useState<string | null>(null);
@@ -77,8 +80,28 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
   const Icon = ({ name }: { name: string }) => icons[name] ? <span aria-hidden="true" style={{ display: 'contents' }} dangerouslySetInnerHTML={{ __html: icons[name] }} /> : null;
   const byId = useCallback((id: string) => lessons.find(item => item.id === id), [lessons]);
   const featured = ['nasa', 'hO1tzmi1V5g', '8jPQjjsBbIc', 'udFxKZRyQt4'].map(byId).filter((l): l is Lesson => Boolean(l));
+  const channels = useMemo(() => {
+    const grouped = new Map<string, Lesson[]>();
+    for (const video of lessons) {
+      const key = channelKey(video.channel);
+      const videos = grouped.get(key);
+      if (videos) videos.push(video);
+      else grouped.set(key, [video]);
+    }
+    const order = (key: string) => featuredChannels.includes(key) ? featuredChannels.indexOf(key) : featuredChannels.length;
+    return Array.from(grouped, ([key, videos]) => ({
+      key, videos, name: videos[0].channel.split(' · ')[0].trim(),
+      channelId: videos.find(video => video.channelId)?.channelId,
+    })).sort((a, b) => order(a.key) - order(b.key) || a.name.localeCompare(b.name));
+  }, [lessons]);
+  const selectedChannel = channels.find(channel => channel.key === activeChannel);
+  const creatorUrl = selectedChannel?.channelId
+    ? `https://www.youtube.com/channel/${selectedChannel.channelId}`
+    : selectedChannel && Object.hasOwn(channelLinks, selectedChannel.key) ? channelLinks[selectedChannel.key] : undefined;
+  const channelDirectory = page === 'Channels' && !selectedChannel;
+  const matchingChannels = channels.filter(channel => channel.name.toLowerCase().includes(search.trim().toLowerCase()));
   const allTopics = ['All', ...Object.keys(topicStyles), ...Array.from(new Set(lessons.map(l => l.topic))).filter(t => t && t !== 'All' && !Object.hasOwn(topicStyles, t))];
-  const list = (page === 'Shorts' ? lessons.filter(isShort) : page === 'Discover' ? lessons : store[page.toLowerCase() as 'saved' | 'history'].map(byId).filter((l): l is Lesson => Boolean(l)))
+  const list = (page === 'Shorts' ? lessons.filter(isShort) : page === 'Discover' ? lessons : page === 'Channels' ? selectedChannel?.videos ?? [] : store[page.toLowerCase() as 'saved' | 'history'].map(byId).filter((l): l is Lesson => Boolean(l)))
     .filter(l => (topic === 'All' || l.topic === topic) && [l.title, l.channel, l.topic, l.goal].join(' ').toLowerCase().includes(search.trim().toLowerCase()) &&
       (lengthFilter === 'all' || (lengthFilter === 'short' ? l.min != null && l.min < 10 : l.min != null && l.min >= 10)));
   const feedKey = JSON.stringify(list.map(lesson => lesson.id));
@@ -91,7 +114,12 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
   const filterCount = Number(lengthFilter !== 'all');
   const home = page === 'Discover' && !search && !filterCount && topic === 'All';
   const hero = featured[slide % Math.max(featured.length, 1)];
-  const goPage = (next: Page) => { setPage(next); setShowFeed(false); setPlayingShort(null); setTopic('All'); setSearch(''); setLengthFilter('all'); setSlide(0); window.scrollTo(0, 0); };
+  const goPage = (next: Page) => { setPage(next); setActiveChannel(null); setShowFeed(false); setPlayingShort(null); setTopic('All'); setSearch(''); setLengthFilter('all'); setSlide(0); window.scrollTo(0, 0); };
+  const openChannel = (name: string) => {
+    playerRef.current?.close();
+    goPage('Channels');
+    setActiveChannel(channelKey(name));
+  };
   const toggleSave = (id: string) => setStore(s => ({ ...s, saved: s.saved.includes(id) ? s.saved.filter(v => v !== id) : [id, ...s.saved] }));
   const openLesson = (lesson: Lesson) => {
     setPlayingShort(null);
@@ -108,8 +136,8 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
   return <>
     <header><div className="wrap bar">
       <button className="brand" onClick={() => goPage('Discover')}><svg viewBox="0 0 42 42" width="40" height="40" fill="none" aria-hidden="true"><path fill="#ff683d" d="M6 8Q6 0 14 4L37 17Q44 21 37 25L14 38Q6 42 6 34Z"/><path d="M15 14L27 21 15 28Z" fill="#121212"/></svg>Curio</button>
-      <nav>{(Object.entries(views) as [Page, string][]).map(([p, icon]) => <button key={p} className={p === page ? 'active' : ''} onClick={() => goPage(p)}><Icon name={icon}/>{p}</button>)}</nav>
-      <label className="search"><span id="glass"><Icon name="Search"/></span><input ref={searchRef} type="search" placeholder="Search videos, topics, channels" aria-label="Search videos" value={search} onChange={e => setSearch(e.target.value)}/><kbd>/</kbd></label>
+      <nav aria-label="Main navigation">{(Object.entries(views) as [Page, string][]).map(([p, icon]) => <button key={p} aria-current={p === page ? 'page' : undefined} className={p === page ? 'active' : ''} onClick={() => goPage(p)}><Icon name={icon}/>{p}</button>)}</nav>
+      <label className="search"><span id="glass"><Icon name="Search"/></span><input ref={searchRef} type="search" placeholder={channelDirectory ? 'Search channels' : 'Search videos, topics, channels'} aria-label={channelDirectory ? 'Search channels' : 'Search videos'} value={search} onChange={e => setSearch(e.target.value)}/><kbd>/</kbd></label>
       <button id="random" title="Surprise me" aria-label="Surprise me" disabled={!list.length} onClick={() => openLesson(list[Math.floor(Math.random() * list.length)])}><Icon name="Shuffle"/><span>Surprise me</span></button>
     </div></header>
     <main className="wrap">
@@ -119,7 +147,27 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
         <div className="dots">{featured.map((l, i) => <button key={l.id} aria-label={`Featured video ${i + 1}`} onClick={() => setSlide(i)} className={slide === i ? 'active' : ''}/>)}</div>
         <div className="arrows"><button aria-label="Previous pick" onClick={() => setSlide((slide + featured.length - 1) % featured.length)}><Icon name="ChevronLeft"/></button><button aria-label="Next pick" onClick={() => setSlide((slide + 1) % featured.length)}><Icon name="ChevronRight"/></button></div>
       </>}</section>
-      <div className="sectionHead"><h2>{search ? 'Search results' : ({ Discover: 'Explore videos', Shorts: 'Shorts', Saved: 'Saved videos', History: 'Watch history' })[page]}</h2><button id="filter" onClick={() => { setPendingLength(lengthFilter); filterRef.current?.showModal(); }}><Icon name="SlidersHorizontal"/>Filters{filterCount ? ` (${filterCount})` : ''}</button></div>
+      {channelDirectory ? <>
+        <div className="sectionHead"><h1 className="channel-title">Channels</h1></div>
+        <div className="channel-grid">
+          {matchingChannels.map(({key, name, videos}) => <button key={key} className="channel-card" onClick={() => openChannel(name)}>
+            <img src={thumb(videos[0])} loading="lazy" alt="" onError={event => { if (videos[0].imported) event.currentTarget.src = '/img/study.jpg'; }}/>
+            <span className="channel-copy">
+              <strong>{name}</strong>
+              <small>{videos.length} {videos.length === 1 ? 'video' : 'videos'}</small>
+            </span>
+            <Icon name="ChevronRight"/>
+          </button>)}
+          {matchingChannels.length === 0 && <p className="empty">No channels match your search.</p>}
+        </div>
+      </> : <>
+      {page === 'Channels' && selectedChannel && <div className="channel-hero">
+        <button onClick={() => goPage('Channels')}><Icon name="ChevronLeft"/> All channels</button>
+        <h1 className="channel-title">{selectedChannel.name}</h1>
+        <p>{selectedChannel.videos.length} {selectedChannel.videos.length === 1 ? 'video' : 'videos'} on Curio</p>
+        {creatorUrl && <a className="secondary" href={creatorUrl} target="_blank" rel="noopener noreferrer">YouTube channel <Icon name="ArrowUpRight"/></a>}
+      </div>}
+      <div className="sectionHead"><h2>{search ? 'Search results' : ({ Discover: 'Explore videos', Shorts: 'Shorts', Channels: 'Videos', Saved: 'Saved videos', History: 'Watch history' })[page]}</h2><button id="filter" onClick={() => { setPendingLength(lengthFilter); filterRef.current?.showModal(); }}><Icon name="SlidersHorizontal"/>Filters{filterCount ? ` (${filterCount})` : ''}</button></div>
       {page === 'Shorts' && list.length > 0 && <div className="short-controls">
         <button className="secondary" onClick={() => setShowFeed(!showFeed)}>{showFeed ? 'Show grid' : 'Open Shorts feed'}</button>
         {showFeed && <span>Scroll to move between clips</span>}
@@ -153,13 +201,14 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
       </div> : <div id="grid">{list.filter(l => !home || l.id !== hero?.id).map(l => <article key={l.id}>
         <button className="card" onClick={() => openLesson(l)}><div className="thumb"><img src={thumb(l)} alt="" loading="lazy" onError={e => { if (l.imported) e.currentTarget.src = '/img/study.jpg'; }}/><span className="time">{duration(l)}</span></div><div className="info" style={{color: (topicStyles[l.topic] || ['BookOpen', '#ffc584'])[1]}}><Icon name={(topicStyles[l.topic] || ['BookOpen'])[0]}/> {l.topic}</div><h3>{l.title}</h3><div className="channel">{l.channel}</div></button><Bookmark lesson={l}/>
       </article>)}{!list.filter(l => !home || l.id !== hero?.id).length && <div className="empty">{filterCount || search || topic !== 'All' ? 'No videos match these filters.' : page === 'Saved' ? 'Use the bookmark to save a video here.' : 'Videos you open will appear here.'}<button className="secondary" onClick={() => goPage('Discover')}>Explore all videos</button></div>}</div>}
+      </>}
       <div id="notice" role="status"/><footer>Watch history and saved videos stay on this device</footer>
     </main>
     <dialog id="player" ref={playerRef} onClose={() => setCurrent(null)}>{current && <>
       <div className="row"><div className="kicker">{current.topic} · {duration(current)}</div><button className="round" aria-label="Close lesson" onClick={() => playerRef.current?.close()}><Icon name="X"/></button></div>
       <Video current={current} autoPlay />
       {currentIndex >= 0 && <div className="sequence"><button disabled={currentIndex === 0} onClick={() => openLesson(sequence[currentIndex - 1])}><Icon name="ChevronLeft"/> Previous</button><span>{currentIndex + 1} of {sequence.length}</span><button disabled={currentIndex === sequence.length - 1} onClick={() => openLesson(sequence[currentIndex + 1])}>Next <Icon name="ChevronRight"/></button></div>}
-      <h2>{current.title}</h2><p>{current.channel}</p><div className="row"><div id="saveSlot"><Bookmark lesson={current} big/></div>{!current.local && (current.id === 'nasa' ? <a href="https://svs.gsfc.nasa.gov/13326/" target="_blank" rel="noopener noreferrer">NASA Goddard / Jeremy Schnittman ↗</a> : <a href={`https://www.youtube.com/watch?v=${current.id}`} target="_blank" rel="noopener noreferrer">Open on YouTube <Icon name="ArrowUpRight"/></a>)}</div>
+      <h2>{current.title}</h2><p><button className="creator-link" onClick={() => openChannel(current.channel)}>{current.channel} <Icon name="ChevronRight"/></button></p><div className="row"><div id="saveSlot"><Bookmark lesson={current} big/></div>{!current.local && (current.id === 'nasa' ? <a href="https://svs.gsfc.nasa.gov/13326/" target="_blank" rel="noopener noreferrer">NASA Goddard / Jeremy Schnittman ↗</a> : <a href={`https://www.youtube.com/watch?v=${current.id}`} target="_blank" rel="noopener noreferrer">Open on YouTube <Icon name="ArrowUpRight"/></a>)}</div>
       {current.description && <details className="video-description"><summary>Description from YouTube</summary><p>{current.description}</p></details>}
       {current.goal && <p>{current.goal}</p>}
       {related.length > 0 && <section className="related-videos" aria-label="More in this topic">

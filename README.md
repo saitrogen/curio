@@ -10,6 +10,12 @@ A student video library with a finite discovery feed, short lessons, bookmarks a
 
 This repository is **public**. Only add links intended for everyone. Unlisted links would become public here. Do not add private links, cookies or keys. Private playlists are unsupported. YouTube may restrict automated requests and some videos cannot be embedded. A failed import leaves the previous GitHub catalog in place.
 
+## Channels
+
+The Channels tab automatically groups videos by creator. To add a curated creator, add one or more of their video or playlist links to `playlists.txt`.
+
+To opt into a rolling feed, add a public `https://www.youtube.com/@handle` or `https://www.youtube.com/channel/UC…` URL on its own line. This uses the YouTube Data API key and considers up to 8 recent uploads per channel. Live, upcoming, private and non-embeddable entries are omitted. Older videos can roll out of the catalog, so use individual video links to keep a permanent selection.
+
 ## YouTube Data API
 
 1. Create or select a Google Cloud project and [enable YouTube Data API v3](https://console.cloud.google.com/apis/library/youtube.googleapis.com).

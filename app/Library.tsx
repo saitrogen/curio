@@ -21,7 +21,8 @@ export function importedLessons(rows: unknown, builtin: Lesson[]): Lesson[] {
     if (seen.has(id)) continue
     seen.add(id)
     const description = typeof row.description === 'string' ? row.description.slice(0, 600) : undefined
-    videos.push({ id, title, channel, topic, short, description, imported: true, min: seconds ? seconds / 60 : null })
+    const channelId = typeof row.channel_id === 'string' && /^UC[a-zA-Z0-9_-]{22}$/.test(row.channel_id) ? row.channel_id : undefined
+    videos.push({ id, title, channel, topic, short, description, channelId, imported: true, min: seconds ? seconds / 60 : null })
   }
   return videos
 }
@@ -52,10 +53,11 @@ export default function Library({ builtin, snapshot, icons }: Props) {
       })
       .then(videos => {
         if (controller.signal.aborted) return
-        const cachedDescriptions = new Map(bundled.map(video => [video.id, video.description]))
+        const bundledById = new Map(bundled.map(video => [video.id, video]))
         setLessons([...builtin, ...videos.map(video => ({
           ...video,
-          description: video.description ?? cachedDescriptions.get(video.id),
+          description: video.description ?? bundledById.get(video.id)?.description,
+          channelId: video.channelId ?? bundledById.get(video.id)?.channelId,
         }))])
       })
       .catch(() => { /* Keep the prebuilt lessons when the CDN is unreachable. */ })

@@ -11,7 +11,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit, urlencode
+from urllib.parse import parse_qs, urlsplit, urlencode, unquote
 from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,6 +21,9 @@ VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 PLAYLIST_ID_RE = re.compile(r"^[A-Za-z0-9_-]{10,80}$")
 ALLOWED_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"}
 MAX_URLS = 100
+CHANNEL_UPLOAD_LIMIT = 8
+CHANNEL_ID_RE = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
+HANDLE_RE = re.compile(r"^@[\w.-]{3,30}$")
 
 
 class ImportError(ValueError):
@@ -53,12 +56,17 @@ def validate_url(value: str) -> tuple[str, str, bool]:
 
     video_id = query.get("v", [""])[0] if parts.path == "/watch" else ""
     explicit_shorts = False
-    path_parts = parts.path.strip("/").split("/")
+    path_parts = unquote(parts.path).strip("/").split("/")
+    channel_parts = path_parts[:-1] if path_parts[-1] in {"videos", "shorts", "featured"} else path_parts
+    if len(channel_parts) == 1 and HANDLE_RE.fullmatch(channel_parts[0]):
+        return "channel", f"https://www.youtube.com/{path_parts[0]}", False
+    if len(channel_parts) == 2 and channel_parts[0] == "channel" and CHANNEL_ID_RE.fullmatch(channel_parts[1]):
+        return "channel", f"https://www.youtube.com/channel/{path_parts[1]}", False
     if len(path_parts) == 2 and path_parts[0] in {"shorts", "embed", "live"}:
         video_id = path_parts[1]
         explicit_shorts = path_parts[0] == "shorts"
     if not VIDEO_ID_RE.fullmatch(video_id):
-        raise ImportError("URL must identify one YouTube video or Shorts video")
+        raise ImportError("URL must identify a YouTube video, playlist, or channel")
     return "video", f"https://www.youtube.com/watch?v={video_id}", explicit_shorts
 
 
@@ -147,13 +155,13 @@ def _duration_seconds(value: str) -> int:
     return int(float(days or 0) * 86400 + float(hours or 0) * 3600 + float(minutes or 0) * 60 + float(seconds or 0))
 
 
-def _api_playlist_lessons(playlist_id: str, topic: str, api_key: str) -> list[dict]:
+def _api_playlist_lessons(playlist_id: str, topic: str, api_key: str, limit: int | None = None) -> list[dict]:
     """Fetch playlist pages, then hydrate accessible video details in batches."""
     ids = []
     page_token = None
     seen_tokens = set()
     while True:
-        params = {"part": "snippet,contentDetails", "playlistId": playlist_id, "maxResults": 50}
+        params = {"part": "snippet,contentDetails", "playlistId": playlist_id, "maxResults": min(50, limit) if limit is not None else 50}
         if page_token:
             params["pageToken"] = page_token
         page = _api_request("playlistItems", params, api_key)
@@ -169,6 +177,9 @@ def _api_playlist_lessons(playlist_id: str, topic: str, api_key: str) -> list[di
                 resource = rid.get("videoId") if isinstance(rid, dict) else None
             if isinstance(resource, str) and VIDEO_ID_RE.fullmatch(resource):
                 ids.append(resource)
+        if limit is not None and len(ids) >= limit:
+            ids = ids[:limit]
+            break
         page_token = page.get("nextPageToken")
         if not page_token:
             break
@@ -197,7 +208,10 @@ def _api_playlist_lessons(playlist_id: str, topic: str, api_key: str) -> list[di
             if not isinstance(status, dict) or not isinstance(snippet, dict) or not isinstance(details, dict):
                 continue
             # Unavailable/private/deleted items often do not appear in videos.list at all.
-            if status.get("privacyStatus") not in {"public", "unlisted"} or status.get("embeddable") is False:
+            if (status.get("privacyStatus") not in {"public", "unlisted"}
+                    or status.get("embeddable") is False
+                    or (limit is not None and (status.get("privacyStatus") != "public"
+                        or snippet.get("liveBroadcastContent") in {"upcoming", "live"}))):
                 continue
             video_id = video.get("id")
             title = snippet.get("title")
@@ -215,12 +229,34 @@ def _api_playlist_lessons(playlist_id: str, topic: str, api_key: str) -> list[di
                 "id": video_id,
                 "title": title.strip(),
                 "channel": channel.strip(),
+                **_channel_metadata(snippet.get("channelId")),
                 **({"description": description} if description else {}),
                 "seconds": seconds,
                 "topic": topic,
                 "short": seconds is not None and seconds <= 180,
             })
     return lessons
+
+
+def _api_channel_lessons(url: str, topic: str, api_key: str) -> list[dict]:
+    key = url.rsplit("/", 1)[-1]
+    response = _api_request("channels", {
+        "part": "contentDetails", "forHandle" if key.startswith("@") else "id": key,
+    }, api_key)
+    items = response.get("items", [])
+    if not isinstance(items, list) or len(items) != 1:
+        raise ImportError("YouTube channel could not be resolved")
+    details = items[0].get("contentDetails", {}).get("relatedPlaylists", {})
+    playlist = details.get("uploads")
+    if not isinstance(playlist, str) or not PLAYLIST_ID_RE.fullmatch(playlist):
+        raise ImportError("YouTube channel does not have a readable uploads playlist")
+    return _api_playlist_lessons(playlist, topic, api_key, limit=CHANNEL_UPLOAD_LIMIT)
+
+
+def _channel_metadata(channel_id: object) -> dict:
+    if isinstance(channel_id, str) and CHANNEL_ID_RE.fullmatch(channel_id):
+        return {"channel_id": channel_id}
+    return {}
 
 
 def _api_video_lesson(video_id: str, topic: str, api_key: str, explicit_shorts: bool = False) -> dict:
@@ -238,7 +274,7 @@ def _api_video_lesson(video_id: str, topic: str, api_key: str, explicit_shorts: 
         raise ImportError(f"Video {video_id} is unavailable through YouTube Data API")
     duration = details.get("duration")
     seconds = _duration_seconds(duration) if isinstance(duration, str) else None
-    info = {"id": video_id, "title": snippet.get("title"), "channel": snippet.get("channelTitle"), "duration": seconds, "description": snippet.get("description")}
+    info = {"id": video_id, "title": snippet.get("title"), "channel": snippet.get("channelTitle"), "channel_id": snippet.get("channelId"), "duration": seconds, "description": snippet.get("description")}
     return _lesson(info, topic, explicit_shorts)
 
 
@@ -271,6 +307,7 @@ def _lesson(info: dict, topic: str, explicit_shorts: bool = False) -> dict:
         **({"description": description} if description else {}),
         "title": title.strip(),
         "channel": channel.strip(),
+        **_channel_metadata(info.get("channel_id")),
         "seconds": seconds,
         "topic": topic,
         "short": bool(explicit_shorts or (seconds is not None and seconds <= 180)),
@@ -291,9 +328,13 @@ def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "", api
     candidates = []
     if playlist_url:
         kind, canonical, _ = validate_url(playlist_url)
-        if kind != "playlist":
-            raise ImportError("playlist_url must be a YouTube playlist URL")
-        if api_key:
+        if kind == "channel":
+            if not api_key:
+                raise ImportError("Channel import requires the YouTube Data API key")
+            candidates = _api_channel_lessons(canonical, topic, api_key)
+        elif kind != "playlist":
+            raise ImportError("Expected a YouTube playlist or channel URL")
+        elif api_key:
             playlist_id = parse_qs(urlsplit(canonical).query).get("list", [""])[0]
             candidates = _api_playlist_lessons(playlist_id, topic, api_key)
         else:
@@ -311,7 +352,7 @@ def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "", api
         for url in urls:
             kind, canonical, explicit_shorts = validate_url(url)
             if kind != "video":
-                raise ImportError("Playlist links cannot be mixed with video URLs")
+                raise ImportError("Playlist or channel links cannot be mixed with video URLs")
             if api_key:
                 video_id = parse_qs(urlsplit(canonical).query)["v"][0]
                 candidates.append(_api_video_lesson(video_id, topic, api_key, explicit_shorts))
@@ -354,7 +395,7 @@ def sync(source: Path = ROOT / "playlists.txt") -> int:
                     topic, link = "Other", line
                 try:
                     kind, _, _ = validate_url(link.strip())
-                    if kind == "playlist":
+                    if kind in {"playlist", "channel"}:
                         import_lessons(topic, playlist_url=link, api_key=api_key)
                     else:
                         import_lessons(topic, video_urls=link, api_key=api_key)

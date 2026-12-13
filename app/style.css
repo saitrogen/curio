@@ -120,3 +120,20 @@ video{display:block;width:100%;max-height:53vh;background:black;border-radius:12
 .related-videos button{width:100%;text-align:left;gap:12px;padding:10px 8px;border-radius:8px}
 .related-videos button:hover{background:#25252b}
 .related-videos small{display:block;color:var(--muted);font-weight:500;margin-top:3px}
+
+.channel-title { margin: 0; font-size: clamp(28px, 5vw, 46px); }
+.channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr)); gap: 14px; margin: 20px 0 36px; }
+.channel-card { min-width: 0; width: 100%; padding: 12px; gap: 12px; text-align: left; border: 1px solid var(--line); border-radius: 14px; background: #191b21; }
+.channel-card:hover, .channel-card:focus-visible { border-color: var(--accent); }
+.channel-card img { width: 60px; height: 60px; flex: 0 0 60px; border-radius: 10px; object-fit: cover; background: #080809; }
+.channel-copy { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.channel-copy strong, .channel-copy small { display: block; }
+.channel-copy small, .channel-hero p { color: var(--muted); }
+.channel-copy small { margin-top: 4px; }
+.channel-hero { margin-top: 28px; padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(125deg, #30201d, #16171d 70%); }
+.channel-hero p { margin: 5px 0; }
+.channel-hero button { margin-bottom: 18px; }
+.channel-hero .secondary { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; text-decoration: none; }
+.creator-link { display: inline-flex; align-items: center; gap: 4px; }
+.creator-link:hover { color: var(--accent); }
+@media(max-width:480px){nav{gap:6px}nav button svg{display:none}}

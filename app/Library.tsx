@@ -33,7 +33,7 @@ export default function Library({ builtin, snapshot, icons }: Props) {
     if (location.hostname !== 'curio-student.pages.dev') return
     const controller = new AbortController()
     const timer = setTimeout(() => controller.abort(), 8000)
-    fetch(url, { signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer' })
+    fetch(url, { cache: 'no-cache', signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer' })
       .then(response => {
         if (!response.ok) throw new Error('Catalog unavailable')
         return response.json()

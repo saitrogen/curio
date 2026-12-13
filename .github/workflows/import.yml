@@ -40,6 +40,7 @@ jobs:
           python scripts/import_playlist.py --sync
       - run: node check.mjs
       - name: Commit catalog if changed
+        id: publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -53,3 +54,10 @@ jobs:
           git commit -m "Sync YouTube lessons from playlists.txt"
           gh auth setup-git
           git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Refresh the public catalog cache after a sync commit
+        if: steps.publish.outputs.changed == 'true'
+        run: |
+          curl --fail --silent --show-error --max-time 20 \
+            'https://purge.jsdelivr.net/gh/saitrogen/curio@main/app/imports.json' \
+            || echo "::warning::The public catalog will refresh when the CDN cache expires."

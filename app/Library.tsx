@@ -19,7 +19,8 @@ export function importedLessons(rows: unknown, builtin: Lesson[]): Lesson[] {
     const { id, title, channel, seconds, topic, short } = row
     if (seen.has(id)) continue
     seen.add(id)
-    videos.push({ id, title, channel, topic, short, imported: true, min: seconds ? seconds / 60 : null })
+    const description = typeof row.description === 'string' ? row.description.slice(0, 600) : undefined
+    videos.push({ id, title, channel, topic, short, description, imported: true, min: seconds ? seconds / 60 : null })
   }
   return videos
 }
@@ -30,7 +31,7 @@ export default function Library({ builtin, snapshot, icons }: Props) {
   const [lessons, setLessons] = useState(() => [...builtin, ...importedLessons(snapshot, builtin)])
   useEffect(() => {
     // Only the live site follows the public catalog. Local builds and forks use their own copy.
-    if (location.hostname !== 'curio-student.pages.dev') return
+    if (!['curio-student.pages.dev', 'curio.mathsido.in'].includes(location.hostname)) return
     const controller = new AbortController()
     const timer = setTimeout(() => controller.abort(), 8000)
     fetch(url, { cache: 'no-cache', signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer' })

@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 export type Lesson = {
   id: string; title: string; channel: string; topic: string; min: number | null;
   img?: string; goal?: string; q?: string; choices?: string[]; why?: string;
+  description?: string;
   short?: boolean; local?: boolean; imported?: boolean;
 };
 type Props = { lessons: Lesson[]; icons: Record<string, string> };
@@ -26,6 +27,10 @@ const thumb = (lesson: Lesson) => {
   const img = lesson.img && /^[\w-]+$/.test(lesson.img) ? lesson.img : 'study';
   return `/img/${img}${['curve', 'network', 'phage'].includes(img) ? '.svg' : '.jpg'}`;
 };
+function Video({ current, autoPlay }: { current: Lesson; autoPlay: boolean }) {
+  return current.local ? <video key={current.id} controls playsInline autoPlay={autoPlay} muted src={`/clips/${current.id}.webm`}/> : current.id === 'nasa' ? <video key={current.id} controls playsInline autoPlay={autoPlay} muted src="/black-hole.webm"><track kind="captions" src="/disk.vtt" srcLang="en" label="English" default/></video> : <iframe key={current.id} title={current.title} src={`https://www.youtube-nocookie.com/embed/${current.id}?autoplay=${autoPlay ? 1 : 0}&rel=0`} referrerPolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen/>
+}
+
 function readStore(): Store {
   try {
     const parsed = JSON.parse(localStorage.getItem('curio1') || '{}');
@@ -39,6 +44,10 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
   const [store, setStore] = useState<Store>(initial);
   const [ready, setReady] = useState(false);
   const [page, setPage] = useState<Page>('Discover');
+  const [showFeed, setShowFeed] = useState(false);
+  const [activeShort, setActiveShort] = useState(0);
+  const [playingShort, setPlayingShort] = useState<string | null>(null);
+  const feedRef = useRef<HTMLDivElement>(null);
   const [topic, setTopic] = useState('All');
   const [slide, setSlide] = useState(0);
   const [search, setSearch] = useState('');
@@ -78,12 +87,20 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
     .filter(l => (topic === 'All' || l.topic === topic) && [l.title, l.channel, l.topic, l.goal].join(' ').toLowerCase().includes(search.trim().toLowerCase()) &&
       (lengthFilter === 'all' || (lengthFilter === 'short' ? l.min != null && l.min < 10 : l.min != null && l.min >= 10)) &&
       (progress === 'all' || (progress === 'new' ? !store.history.includes(l.id) : progress === 'passed' ? store.passed.includes(l.id) : Boolean(l.choices?.length) && !store.passed.includes(l.id))));
+  const feedKey = JSON.stringify(list.map(lesson => lesson.id));
+  useEffect(() => {
+    if (!showFeed) return;
+    setActiveShort(0);
+    setPlayingShort(null);
+    feedRef.current?.scrollTo({ top: 0 });
+  }, [feedKey, showFeed]);
   const filterCount = Number(lengthFilter !== 'all') + Number(progress !== 'all');
   const home = page === 'Discover' && !search && !filterCount && topic === 'All';
   const hero = featured[slide % Math.max(featured.length, 1)];
-  const goPage = (next: Page) => { setPage(next); setTopic('All'); setSearch(''); setLengthFilter('all'); setProgress('all'); setSlide(0); window.scrollTo(0, 0); };
+  const goPage = (next: Page) => { setPage(next); setShowFeed(false); setPlayingShort(null); setTopic('All'); setSearch(''); setLengthFilter('all'); setProgress('all'); setSlide(0); window.scrollTo(0, 0); };
   const toggleSave = (id: string) => setStore(s => ({ ...s, saved: s.saved.includes(id) ? s.saved.filter(v => v !== id) : [id, ...s.saved] }));
   const openLesson = (lesson: Lesson) => {
+    setPlayingShort(null);
     setStore(s => ({ ...s, history: [lesson.id, ...s.history.filter(v => v !== lesson.id)] }));
     const next = [0, 1, 2];
     for (let i = next.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [next[i], next[j]] = [next[j], next[i]]; }
@@ -115,18 +132,47 @@ export default function Curio({ lessons: inputLessons, icons }: Props) {
         <div className="arrows"><button aria-label="Previous pick" onClick={() => setSlide((slide + featured.length - 1) % featured.length)}><Icon name="ChevronLeft"/></button><button aria-label="Next pick" onClick={() => setSlide((slide + 1) % featured.length)}><Icon name="ChevronRight"/></button></div>
       </>}</section>
       <div className="sectionHead"><h2>{search ? 'Search results' : ({ Discover: 'Explore videos', Shorts: 'Shorts', Saved: 'Saved videos', History: 'Watch history' })[page]}</h2><button id="filter" onClick={() => { setPendingLength(lengthFilter); setPendingProgress(progress); filterRef.current?.showModal(); }}><Icon name="SlidersHorizontal"/>Filters{filterCount ? ` (${filterCount})` : ''}</button></div>
-      <div id="shortIntro" hidden={page !== 'Shorts'}>Lessons in three minutes or less. Pick one and try the question.</div>
+      {page === 'Shorts' && list.length > 0 && <div className="short-controls">
+        <button className="secondary" onClick={() => setShowFeed(!showFeed)}>{showFeed ? 'Show grid' : 'Open Shorts feed'}</button>
+        {showFeed && <span>Scroll to move between clips</span>}
+      </div>}
       <div id="topics">{allTopics.map(t => <button key={t} className={topic === t ? 'active' : ''} onClick={() => setTopic(t)}>{t !== 'All' && <Icon name={(topicStyles[t] || ['BookOpen'])[0]}/>} {t}</button>)}</div>
-      <div id="grid">{list.filter(l => !home || l.id !== hero?.id).map(l => <article key={l.id}>
+      {page === 'Shorts' && showFeed && list.length > 0 ? <div className="short-view">
+        <div className="short-feed" ref={feedRef} tabIndex={0} aria-label="Scroll through Shorts" onScroll={event => {
+          const feed = event.currentTarget;
+          const index = Math.round(feed.scrollTop / feed.clientHeight);
+          if (index !== activeShort) {
+            setActiveShort(index);
+            setPlayingShort(null);
+          }
+        }}>
+          {list.map((lesson, index) => <section className="short-slide" key={lesson.id} aria-label={lesson.title}>
+            <div className="short-media">
+              {index === activeShort && playingShort === lesson.id && !current ? <Video current={lesson} autoPlay /> :
+                <button className="short-poster" tabIndex={index === activeShort ? 0 : -1} aria-label={`Play ${lesson.title}`} onClick={() => {
+                  setPlayingShort(lesson.id);
+                  setStore(previous => ({ ...previous, history: [lesson.id, ...previous.history.filter(id => id !== lesson.id)] }));
+                }}><img src={thumb(lesson)} loading="lazy" alt="" onError={e => { if (lesson.imported) e.currentTarget.src = '/img/study.jpg'; }}/><span><Icon name="Play"/> Play</span></button>}
+            </div>
+            <div className="short-caption"><h3>{lesson.title}</h3><p>{lesson.channel} · {duration(lesson)}</p><button className="secondary" tabIndex={index === activeShort ? 0 : -1} onClick={() => openLesson(lesson)}>Lesson details</button></div>
+          </section>)}
+        </div>
+        <div className="short-nav">
+          <button className="secondary" disabled={activeShort <= 0} onClick={() => feedRef.current?.scrollBy({ top: -feedRef.current.clientHeight, behavior: 'smooth' })}>Previous</button>
+          <span>{Math.min(activeShort + 1, list.length)} of {list.length}</span>
+          <button className="secondary" disabled={activeShort >= list.length - 1} onClick={() => feedRef.current?.scrollBy({ top: feedRef.current.clientHeight, behavior: 'smooth' })}>Next</button>
+        </div>
+      </div> : <div id="grid">{list.filter(l => !home || l.id !== hero?.id).map(l => <article key={l.id}>
         <button className="card" onClick={() => openLesson(l)}><div className="thumb"><img src={thumb(l)} alt="" loading="lazy" onError={e => { if (l.imported) e.currentTarget.src = '/img/study.jpg'; }}/><span className="time">{duration(l)}</span></div><div className="info" style={{color: (topicStyles[l.topic] || ['BookOpen', '#ffc584'])[1]}}><Icon name={(topicStyles[l.topic] || ['BookOpen'])[0]}/> {l.topic}{store.passed.includes(l.id) ? ' · Quiz passed' : ''}</div><h3>{l.title}</h3><div className="channel">{l.channel}</div></button><Bookmark lesson={l}/>
-      </article>)}{!list.filter(l => !home || l.id !== hero?.id).length && <div className="empty">{filterCount || search || topic !== 'All' ? 'No videos match these filters.' : page === 'Saved' ? 'Use the bookmark to save a video here.' : 'Videos you open will appear here.'}<button className="secondary" onClick={() => goPage('Discover')}>Explore all videos</button></div>}</div>
-      <div id="notice" role="status"/><footer>Handpicked for curious minds · Times are approximate · Progress stays on this device</footer>
+      </article>)}{!list.filter(l => !home || l.id !== hero?.id).length && <div className="empty">{filterCount || search || topic !== 'All' ? 'No videos match these filters.' : page === 'Saved' ? 'Use the bookmark to save a video here.' : 'Videos you open will appear here.'}<button className="secondary" onClick={() => goPage('Discover')}>Explore all videos</button></div>}</div>}
+      <div id="notice" role="status"/><footer>Times are approximate · Progress stays on this device · <a href="https://mathsido.in/">Mathsido</a></footer>
     </main>
     <dialog id="player" ref={playerRef} onClose={() => setCurrent(null)}>{current && <>
       <div className="row"><div className="kicker">{current.topic} · {duration(current)}</div><button className="round" aria-label="Close lesson" onClick={() => playerRef.current?.close()}><Icon name="X"/></button></div>
-      {current.local ? <video key={current.id} controls playsInline autoPlay muted src={`/clips/${current.id}.webm`}/> : current.id === 'nasa' ? <video key={current.id} controls playsInline autoPlay muted src="/black-hole.webm"><track kind="captions" src="/disk.vtt" srcLang="en" label="English" default/></video> : <iframe key={current.id} title={current.title} src={`https://www.youtube-nocookie.com/embed/${current.id}?autoplay=1&rel=0`} referrerPolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen/>}
+      <Video current={current} autoPlay />
       {currentIndex >= 0 && <div className="sequence"><button disabled={currentIndex === 0} onClick={() => openLesson(sequence[currentIndex - 1])}><Icon name="ChevronLeft"/> Previous</button><span>{currentIndex + 1} of {sequence.length}</span><button disabled={currentIndex === sequence.length - 1} onClick={() => openLesson(sequence[currentIndex + 1])}>Next <Icon name="ChevronRight"/></button></div>}
       <h2>{current.title}</h2><p>{current.channel}</p><div className="row"><div id="saveSlot"><Bookmark lesson={current} big/></div>{!current.local && (current.id === 'nasa' ? <a href="https://svs.gsfc.nasa.gov/13326/" target="_blank" rel="noopener noreferrer">NASA Goddard / Jeremy Schnittman ↗</a> : <a href={`https://www.youtube.com/watch?v=${current.id}`} target="_blank" rel="noopener noreferrer">Open on YouTube <Icon name="ArrowUpRight"/></a>)}</div>
+      {current.description && <details className="video-description"><summary>Description from YouTube</summary><p>{current.description}</p></details>}
       {current.imported || !current.choices?.length ? <div className="quiz"><h3>Think it through</h3><p>What is one idea you could explain to a friend? Give an example in your own words.</p></div> : <><p>{current.goal}</p><div className="quiz"><div className="info"><Icon name="Lightbulb"/> Quick check {store.passed.includes(current.id) ? '· Passed' : ''}</div><h3>{current.q}</h3>{order.filter(i => i < current.choices!.length).map(i => <button key={i} disabled={passedNow} className={answer === i ? (i === 0 ? 'correct' : 'wrong') : ''} onClick={() => selectAnswer(i)}>{current.choices![i]}</button>)}<p aria-live="polite">{answer === null ? '' : answer === 0 ? `Correct! ${current.why || ''}` : `Try again. ${current.goal || ''}`}</p></div></>}
     </>}</dialog>
     <dialog id="filters" ref={filterRef}><form onSubmit={e => { e.preventDefault(); setLengthFilter(pendingLength); setProgress(pendingProgress); filterRef.current?.close(); }}><div className="row"><h2>Filters</h2><button type="button" aria-label="Close" onClick={() => filterRef.current?.close()}>✕</button></div><label>Lesson length<select id="length" value={pendingLength} onChange={e => setPendingLength(e.target.value)}><option value="all">Any length</option><option value="short">Under 10 minutes</option><option value="long">10 minutes or more</option></select></label><label>Progress<select id="progress" value={pendingProgress} onChange={e => setPendingProgress(e.target.value)}><option value="all">Any progress</option><option value="new">Unopened</option><option value="passed">Quiz passed</option><option value="todo">Quiz remaining</option></select></label><div className="row"><button type="button" onClick={() => { setLengthFilter('all'); setProgress('all'); filterRef.current?.close(); }}>Reset</button><button type="submit" className="primary">Apply filters</button></div></form></dialog>

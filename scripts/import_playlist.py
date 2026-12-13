@@ -210,10 +210,12 @@ def _api_playlist_lessons(playlist_id: str, topic: str, api_key: str) -> list[di
                 continue
             duration = details.get("duration")
             seconds = _duration_seconds(duration) if isinstance(duration, str) else None
+            description = _description(snippet.get("description"))
             lessons.append({
                 "id": video_id,
                 "title": title.strip(),
                 "channel": channel.strip(),
+                **({"description": description} if description else {}),
                 "seconds": seconds,
                 "topic": topic,
                 "short": seconds is not None and seconds <= 180,
@@ -236,8 +238,15 @@ def _api_video_lesson(video_id: str, topic: str, api_key: str, explicit_shorts: 
         raise ImportError(f"Video {video_id} is unavailable through YouTube Data API")
     duration = details.get("duration")
     seconds = _duration_seconds(duration) if isinstance(duration, str) else None
-    info = {"id": video_id, "title": snippet.get("title"), "channel": snippet.get("channelTitle"), "duration": seconds}
+    info = {"id": video_id, "title": snippet.get("title"), "channel": snippet.get("channelTitle"), "duration": seconds, "description": snippet.get("description")}
     return _lesson(info, topic, explicit_shorts)
+
+
+def _description(value: object) -> str:
+    if not isinstance(value, str):
+        return ""
+    cleaned = value.strip()
+    return cleaned if len(cleaned) <= 600 else cleaned[:599].rstrip() + "…"
 
 
 def _lesson(info: dict, topic: str, explicit_shorts: bool = False) -> dict:
@@ -256,8 +265,10 @@ def _lesson(info: dict, topic: str, explicit_shorts: bool = False) -> dict:
         if isinstance(duration, bool) or not isinstance(duration, (int, float)) or duration < 0:
             raise ImportError(f"Metadata for {video_id} has an invalid duration")
         seconds = int(duration)
+    description = _description(info.get("description"))
     return {
         "id": video_id,
+        **({"description": description} if description else {}),
         "title": title.strip(),
         "channel": channel.strip(),
         "seconds": seconds,

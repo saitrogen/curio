@@ -4,3 +4,4 @@
 # Science | https://youtu.be/9iMGFqMmUFs
 # Starter playlist — 3Blue1Brown, Essence of calculus
 Math | https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr
+# Commit changes to update the catalog automatically.

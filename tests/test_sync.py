@@ -21,3 +21,9 @@ class SyncTests(unittest.TestCase):
                 self.assertEqual(dst.read_bytes(),previous)
                 src.write_text('# no subscriptions')
                 self.assertEqual(importer.sync(src),0)
+
+    @patch.object(importer, '_author', return_value='Verified creator')
+    def test_missing_playlist_channel(self, lookup):
+        row=importer._lesson(dict(id='BBBBBBBBBBB',title='Preview'), 'Math')
+        self.assertEqual(row['channel'],'Verified creator')
+        lookup.assert_called_once_with('BBBBBBBBBBB')

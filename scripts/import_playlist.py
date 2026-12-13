@@ -10,7 +10,8 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlsplit, urlencode
+from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 IMPORTS_PATH = ROOT / "app" / "imports.json"
@@ -100,6 +101,19 @@ def _load_imports() -> list[dict]:
     return data
 
 
+def _author(video_id: str) -> str:
+    # Some flat playlist responses omit the individual channel name.
+    query = urlencode({"url": f"https://www.youtube.com/watch?v={video_id}", "format": "json"})
+    try:
+        with urlopen("https://www.youtube.com/oembed?" + query, timeout=5) as response:
+            name = json.load(response).get("author_name")
+            if isinstance(name, str) and 0 < len(name.strip()) <= 200:
+                return name.strip()
+    except (OSError, ValueError):
+        pass
+    return "YouTube"
+
+
 def _lesson(info: dict, topic: str, explicit_shorts: bool = False) -> dict:
     video_id = info.get("id")
     title = info.get("title")
@@ -110,7 +124,7 @@ def _lesson(info: dict, topic: str, explicit_shorts: bool = False) -> dict:
     if not isinstance(title, str) or not title.strip() or len(title) > 300:
         raise ImportError(f"Metadata for {video_id} did not contain a usable title")
     if not isinstance(channel, str) or not channel.strip() or len(channel) > 200:
-        raise ImportError(f"Metadata for {video_id} did not contain a usable channel")
+        channel = _author(video_id)
     seconds = None
     if duration is not None:
         if isinstance(duration, bool) or not isinstance(duration, (int, float)) or duration < 0:

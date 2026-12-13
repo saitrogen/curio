@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import Curio, { type Lesson } from './Curio'
 
 const url = 'https://cdn.jsdelivr.net/gh/saitrogen/curio@main/app/imports.json'
+const sourceUrl = 'https://raw.githubusercontent.com/saitrogen/curio/main/app/imports.json'
 
 export function importedLessons(rows: unknown, builtin: Lesson[]): Lesson[] {
   if (!Array.isArray(rows)) throw new Error('Expected a playlist array')
@@ -34,22 +35,28 @@ export default function Library({ builtin, snapshot, icons }: Props) {
     if (!['curio-student.pages.dev', 'curio.mathsido.in'].includes(location.hostname)) return
     const controller = new AbortController()
     const timer = setTimeout(() => controller.abort(), 8000)
-    fetch(url, { cache: 'no-cache', signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer' })
-      .then(response => {
-        if (!response.ok) throw new Error('Catalog unavailable')
-        return response.json()
+    const read = async (endpoint: string) => {
+      const response = await fetch(endpoint, {
+        cache: 'no-cache', signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer',
       })
-      .then(data => {
-        if (!controller.signal.aborted && JSON.stringify(data) !== JSON.stringify(snapshot)) {
-          // A cached feed may predate description support. Preserve snapshot descriptions
-          // for videos that still appear in the feed.
-          const cachedDescriptions = new Map(importedLessons(snapshot, builtin).map(video => [video.id, video.description]))
-          const videos = importedLessons(data, builtin).map(video => ({
-            ...video,
-            description: video.description ?? cachedDescriptions.get(video.id),
-          }))
-          setLessons([...builtin, ...videos])
-        }
+      if (!response.ok) throw new Error('Catalog unavailable')
+      return importedLessons(await response.json(), builtin)
+    }
+    const bundled = importedLessons(snapshot, builtin)
+    read(url)
+      .then(async videos => {
+        const ids = new Set(videos.map(video => video.id))
+        // If the edge is behind the deployed snapshot, check the source before dropping entries.
+        if (bundled.some(video => !ids.has(video.id))) return read(sourceUrl)
+        return videos
+      })
+      .then(videos => {
+        if (controller.signal.aborted) return
+        const cachedDescriptions = new Map(bundled.map(video => [video.id, video.description]))
+        setLessons([...builtin, ...videos.map(video => ({
+          ...video,
+          description: video.description ?? cachedDescriptions.get(video.id),
+        }))])
       })
       .catch(() => { /* Keep the prebuilt lessons when the CDN is unreachable. */ })
       .finally(() => clearTimeout(timer))

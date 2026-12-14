@@ -76,12 +76,13 @@ export default function Library({ builtin, snapshot, icons, courses }: Props) {
     }).sort((a, b) => a.position - b.position).map(video => video.id),
   })).filter(course => course.videoIds.length > 0)
   const collections = [
-    { id: 'build', title: 'Build and experiment', topic: 'Hands-on', includes: ['Build & experiment'] },
-    { id: 'life', title: 'Useful things to know', topic: 'Everyday skills', includes: ['Life skills', 'Digital skills'] },
-    { id: 'space', title: 'Beyond Earth', topic: 'Space', includes: ['Space'] },
+    { id: 'build', title: 'Build and experiment', topic: 'Hands-on', topics: ['Build & experiment'] },
+    { id: 'life', title: 'Useful things to know', topic: 'Everyday skills', topics: ['Life skills', 'Digital skills'] },
+    { id: 'iimb', title: 'IIM Bangalore course previews', topic: 'Business', topics: ['Business course previews'] },
+    { id: 'space', title: 'Beyond Earth', topic: 'Space', topics: ['Space'] },
   ]
   for (const group of collections) {
-    const videoIds = lessons.filter(video => group.includes(video.topic)).map(video => video.id)
+    const videoIds = lessons.filter(video => group.topics.includes(video.topic)).map(video => video.id)
     if (videoIds.length) playlists.push({ id: group.id, title: group.title, topic: group.topic, videoIds })
   }
   return <Curio lessons={lessons} icons={icons} playlists={playlists} />

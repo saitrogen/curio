@@ -61,12 +61,5 @@
     "topic": "Psychology",
     "description": "Explore how people think, perceive, learn, and behave with Paul Bloom.",
     "url": "https://www.youtube.com/playlist?list=PL6A08EB4EEFF3E91F"
-  },
-  {
-    "title": "Machine Learning (CS229)",
-    "institution": "Stanford University",
-    "topic": "Computer science",
-    "description": "An advanced course on supervised learning, models and generalization.",
-    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU"
   }
 ]

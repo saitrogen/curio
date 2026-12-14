@@ -238,5 +238,2683 @@
     "seconds": 478,
     "topic": "Build & experiment",
     "short": false
+  },
+  {
+    "id": "HJP0a6vKvlo",
+    "title": "CS50x - Introduction",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/fVTtTKRuiik, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/hKpAHgT9VxM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer\nOpenCourseWare: https://cs50.harvard.e…",
+    "seconds": 104,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 0
+    }
+  },
+  {
+    "id": "UuIEbpQms8o",
+    "title": "CS50x - Lecture 0 - Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/GHZzYAy4NKA, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/nfYOp3_SyqM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n*** \n\nTABLE OF CONTENTS\n00:00:00 - Introduction  \n00:02:03 - This is CS50\n00:02:24 - Artificial Intelligence\n00:14:12 - Computer Science\n00:15:36 - Unary\n00:16:06 - Binary\n00:29:46 - ASCII\n00:40:52 - Unicode\n00:44:57 - Color\n00:50:17 - Representation\n00:55:23 - Algorithms\n01:04:45…",
+    "seconds": 7253,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 1
+    }
+  },
+  {
+    "id": "SlqjA04_dpk",
+    "title": "CS50x - Lecture 1 - C",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/eepzDoovmAw, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/7hxVvUoo-PI, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n*** \n\nTABLE OF CONTENTS\n00:00:00 - Introduction\n00:00:43 - Source Code\n00:05:01 - Visual Studio Code for CS50\n00:09:00 - Hello, World\n00:14:33 - From Scratch to C\n00:24:10 - Header Files\n00:27:10 - CS50 Manual Pages\n00:31:01 - Hello, You\n00:44:03 - Terminal Commands\n00:55:49 - Cond…",
+    "seconds": 9018,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 2
+    }
+  },
+  {
+    "id": "h5Gc1n8ZuU8",
+    "title": "CS50x - Lecture 2 - Arrays",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/vdCJU-1mB-A, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/G7erq8mRYdk, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n00:00:00 - Introduction\n00:00:43 – Reading Levels\n00:05:49 – Debugging\n00:26:09 – debug50\n00:39:36 – Compiling\n01:01:47 – Types\n01:05:36 – scores.c\n01:12:40 – Arrays\n01:29:56 – Strings\n01:47:57 – String Length\n01:59:45 – uppercase.c\n02:06:55 – Command Line Ar…",
+    "seconds": 8735,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 3
+    }
+  },
+  {
+    "id": "6Svu_ae5ebk",
+    "title": "CS50x - Lecture 3 - Algorithms",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/1dV61IMUwIc, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/zU0DbilHvYM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n00:00:00 - Introduction\n00:00:43 – Overview\n00:11:55 – Searching\n00:14:27 – Linear Search\n00:17:40 – Binary Search\n00:27:01 – Running Time\n00:38:54 – search.c\n00:50:12 – phonebook.c\n00:56:09 – Structs\n01:02:13 – Sorting\n01:12:20 – Selection Sort\n01:20:12 – Bu…",
+    "seconds": 7176,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 4
+    }
+  },
+  {
+    "id": "db0H0U13YsA",
+    "title": "CS50x - Lecture 4 - Memory",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/DweS4KseeDE, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/xRW70LgrEho, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:43 – Pixel Art\n00:04:37 – Hexadecimal\n00:11:44 – Memory\n00:18:05 – Pointers\n00:31:28 - Strings\n00:43:34 – Pointer Arithmetic\n00:47:42 – String Comparison\n00:57:11 – Copying and malloc\n01:13:17 – Valgrind\n01:23:11 – Garbage Value…",
+    "seconds": 8395,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 5
+    }
+  },
+  {
+    "id": "PmAI76OGE_E",
+    "title": "CS50x - Lecture 5 - Data Structures",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/pttqNxchp9k, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/Q0xvQT87ekA, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:43 – Jack Learns the Facts\n00:03:35 – Stacks and Queues\n00:10:44 – Dictionaries\n00:12:26 – Resizing Arrays\n00:27:16 – realloc\n00:33:03 – Linked Lists\n01:22:04 – Trees\n01:36:47 – Hashing and Hash Tables\n01:53:51 – Tries\n\n***\n\nHOW…",
+    "seconds": 7430,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 6
+    }
+  },
+  {
+    "id": "Rl0ludWTLxs",
+    "title": "CS50x - Lecture 6 - Python",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/iIG8j9kWlIY, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/N3zVFYQu3bU, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:43 – Python\n00:06:13 – Speller\n00:12:47 – Filter\n00:16:51 – Functions\n00:38:16 – Data Types\n00:40:00 – Calculator\n00:48:50 – Conditionals\n00:52:11 – Compare\n01:02:55 – Object-Oriented Programming\n01:05:06 – copy.py\n01:11:53 – Lo…",
+    "seconds": 8972,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 7
+    }
+  },
+  {
+    "id": "oqRU2So6Z2Y",
+    "title": "CS50x - Lecture 7 - SQL",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/Samqz7iHwPM, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/VnfMRaZUSrc, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:43 – Flat-file Databases\n00:24:10 – Relational Databases\n00:53:24 – Shows\n00:59:45 – Schema\n01:04:16 – Data Types and Constraints\n01:06:05 – Primary and Foreign Keys\n01:06:58 – Querying\n01:40:47 – Indexes\n01:45:56 – Python and S…",
+    "seconds": 8133,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 8
+    }
+  },
+  {
+    "id": "-9bo8HlSxwQ",
+    "title": "CS50x - Artificial Intelligence",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/YFzkVvjiPmM, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/MTSE0ZOpyDc, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n00:00:00 - Introduction\n00:00:43 – Welcome\n00:02:53 – Generative Artificial Intelligence\n00:07:56 – Prompt Engineering\n00:09:30 – CS50.ai\n00:11:05 – Copilot\n00:17:29 – AI\n00:20:52 – Decision Trees\n00:23:56 – Minimax\n00:29:00 – Machine Learning\n00:37:26 – Deep…",
+    "seconds": 2869,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 9
+    }
+  },
+  {
+    "id": "yYst7puZXjw",
+    "title": "CS50x - Lecture 8 - HTML, CSS, JavaScript",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/i_GmZgveqpw, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/3Ph5G_sfrFM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:43 – TCP/IP\n00:11:30 – Ports\n00:16:37 – DNS\n00:20:22 – DHCP\n00:21:52 – HTTP\n00:30:25 – Status Codes\n00:35:30 – Inspect\n00:42:20 – HTML\n01:22:20 – Regular Expressions\n01:29:34 – CSS\n01:43:46 – Bootstrap\n01:51:03 – JavaScript\n02:0…",
+    "seconds": 8532,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 10
+    }
+  },
+  {
+    "id": "am7POvSZ4GE",
+    "title": "CS50x - Lecture 9 - Flask",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/Uddye35TNp4, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/7Yd_xMuzPHE, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:43 – Flask\n00:28:41 – Forms\n00:33:31 – Jinja\n00:37:12 – Templates\n00:48:10 – Request Methods\n00:54:22 – Frosh IMs\n01:31:10 – SQLite and Python\n01:57:05 – Cookies and Sessions\n02:02:47 – Shopping Cart\n02:15:55 – Shows\n02:20:29 –…",
+    "seconds": 8796,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 11
+    }
+  },
+  {
+    "id": "ApQTgFkf8TU",
+    "title": "CS50x - Lecture 10 - The End",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Assista a esta palestra em português em https://youtu.be/sQBEFAwdvxc, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/0IjFxHxs88c, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:43 – Welcome\n00:03:17 – Computational Thinking\n00:16:14 – Recap\n00:23:36 – Charades\n00:30:13 – Looking Ahead\n00:39:48 – Quiz Show\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS…",
+    "seconds": 3125,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6": 12
+    }
+  },
+  {
+    "id": "SDsFt2d5Hbw",
+    "title": "Introduction - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "Register at https://cs50.edx.org/scratch.\n\nAn introduction to programming using Scratch, a visual programming language via which aspiring programmers can write code by dragging and dropping graphical blocks (that resemble puzzle pieces) instead of typing out text. Used at the start of Harvard College’s introductory course in computer science, CS50, Scratch was designed at MIT’s Media Lab, empowering students with no prior programming experience to design their own animations, games, interactive art, and stories. Using Scratch, this course introduces students to fundamentals of programming, fo…",
+    "seconds": 102,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 0
+    }
+  },
+  {
+    "id": "3pIdX9__-OI",
+    "title": "Sprites - Lecture 1 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:02:13 - Sprites\n00:11:00 - Costumes\n00:17:52 - Backdrops\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer\nOpenCourseWare: https://cs50.harvard.edu/x\n\nHOW TO JOIN CS50 COMMUNITIES\n\nDiscord: https://discord.gg/T8QZqRx\nEd: https://cs50.harvard.e…",
+    "seconds": 1424,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 1
+    }
+  },
+  {
+    "id": "M5ngdlBeUrM",
+    "title": "Functions - Lecture 2 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:01:13 - Move\n00:04:21 - Move and Turn\n00:10:28 - Glide\n00:13:53 - Say\n00:16:38 - Bear 1\n00:20:04 - Bear 2\n00:25:39 - Duck\n00:26:38 - Music\n00:29:42 - Pen\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer\nOpenCourseWare: https://cs50.harvard.ed…",
+    "seconds": 2023,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 2
+    }
+  },
+  {
+    "id": "7P4QR2o3pME",
+    "title": "Events - Lecture 3 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:00:42 - When Flag Clicked\n00:06:13 - When Sprite Clicked\n00:08:10 - Backdrop Chooser\n00:13:12 - Drum Kit\n00:16:03 - When Key Pressed\n00:17:10 - Swimming Fish\n00:23:18 - Balloon\n00:25:24 - Timer\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer…",
+    "seconds": 1787,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 3
+    }
+  },
+  {
+    "id": "4psGe3sOAwo",
+    "title": "Values - Lecture 4 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:00:40 - Position\n00:12:26 - Walking Hedgehog\n00:16:02 - Rotating Hedgehog\n00:18:04 - Timing Hedgehog\n00:20:29 - Hello\n00:23:54 - How many steps?\n00:24:51 - Where to go?\n00:26:04 - How many legs?\n00:28:23 - What time?\n\n\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https:…",
+    "seconds": 1830,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 4
+    }
+  },
+  {
+    "id": "0GLECNrj_T4",
+    "title": "Conditions - Lecture 5 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:01:30 - Meow\n00:04:56 - Cat and Balloon\n00:06:35 - Cat and Trees\n00:08:58 - Balloon\n00:10:26 - Numbers\n00:20:06 - Hedgehog Race 1\n00:22:46 - Hedgehog Race 2\n00:24:19 - Hedgehog Maze\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer\nOpenCourseW…",
+    "seconds": 1689,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 5
+    }
+  },
+  {
+    "id": "LTlVuFgBXSE",
+    "title": "Loops - Lecture 6 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:01:13 - Walking Cat\n00:08:04 - Swimming Fish\n00:12:30 - Pet the Cat\n00:16:42 - Meow\n00:19:54 - Circle\n00:21:20 - Balloon 1\n00:24:57 - Balloon 2\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer\nOpenCourseWare: https://cs50.harvard.edu/x\n\nHOW T…",
+    "seconds": 1652,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 6
+    }
+  },
+  {
+    "id": "PWdijfqVvqs",
+    "title": "Variables - Lecture 7 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:01:02 - Counting Cat\n00:07:29 - Chase the Star\n00:15:01 - Bouncing Ball\n00:24:29 - Balloon\n00:27:38 - Spiral\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer\nOpenCourseWare: https://cs50.harvard.edu/x\n\nHOW TO JOIN CS50 COMMUNITIES\n\nDiscord: h…",
+    "seconds": 1922,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 7
+    }
+  },
+  {
+    "id": "D1WjtbQj8sM",
+    "title": "Abstraction - Lecture 8 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:00:38 - Dinosaur Game\n00:11:56 - Balloon 1\n00:16:52 - Balloon 2\n00:20:41 - Walking Bear\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer\nOpenCourseWare: https://cs50.harvard.edu/x\n\nHOW TO JOIN CS50 COMMUNITIES\n\nDiscord: https://discord.gg/T8Q…",
+    "seconds": 1477,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 8
+    }
+  },
+  {
+    "id": "cTAE_e9A65U",
+    "title": "Building from Scratch - Lecture 9 - CS50's Introduction to Programming with Scratch",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "00:00:00 - Introduction\n00:02:57 - Broadcasts\n00:05:24 - Control the Duck\n00:08:31 - Visiting Fish\n00:09:38 - Stars\n00:11:45 - Crystal Catch\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.\n\n***\n\nHOW TO SUBSCRIBE\n\nhttp://www.youtube.com/subscription_center?add_user=cs50tv\n\nHOW TO TAKE CS50\n\nedX: https://cs50.edx.org/\nHarvard Extension School: https://cs50.harvard.edu/extension\nHarvard Summer School: https://cs50.harvard.edu/summer\nOpenCourseWare: https://cs50.harvard.edu/x\n\nHOW TO JOIN CS50 COMMUNITIES\n\nDisco…",
+    "seconds": 2038,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5": 9
+    }
+  },
+  {
+    "id": "OvKCESUCWII",
+    "title": "CS50P - Introduction",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nAn introduction to programming using a language called Python. Learn how to read and write code as well as how to test and \"debug\" it. Designed for students with or without prior programming experience who'd like to learn Python specifically. Learn about functions, arguments, and return values (oh my!); variables and types; condition…",
+    "seconds": 257,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 0
+    }
+  },
+  {
+    "id": "JP7ITIXGpHk",
+    "title": "CS50P - Lecture 0 - Functions, Variables",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - hello.py\n00:03:19 - Command-line Interface\n00:04:00 - Python Interpreter\n00:05:06 - Functions, Arguments, Side Effects\n00:07:35 - Bugs and Debugging\n00:09:54 - VS Code and Integrated Development Environments (IDEs) \n00:12:16 - Return Values and Variables\n00:19:56 - Comments and Ps…",
+    "seconds": 6338,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 1
+    }
+  },
+  {
+    "id": "_b6NgY_pMdw",
+    "title": "CS50P - Lecture 1 - Conditionals",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - Conditionals\n00:02:47 - if\n00:09:56 - elif\n00:15:06 - else\n00:18:30 - or\n00:22:06 - Not Equal\n00:24:17 - Indentation, Colons\n00:25:13 - and\n00:28:48 - Chaining Comparison Operators\n00:32:20 - Bugs\n00:34:16 - Modulo\n00:40:00 - Boolean\n00:44:10 - Pythonic Expressions\n00:48:15 - matc…",
+    "seconds": 3368,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 2
+    }
+  },
+  {
+    "id": "-7xg8pGcP6w",
+    "title": "CS50P - Lecture 2 - Loops",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - Loops\n00:00:50 - cat.py\n00:03:24 - while\n00:16:21 - for\n00:27:00 - Validating Input\n00:34:59 - Iteration with Lists\n00:40:36 - len\n00:45:47 - Dictionaries\n00:57:02 - Lists of Dictionaries\n01:05:02 - Nested Loops\n01:20:17 - Conclusion\n\nAn introduction to programming using a languag…",
+    "seconds": 4847,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 3
+    }
+  },
+  {
+    "id": "LW7g1169v7w",
+    "title": "CS50P - Lecture 3 - Exceptions",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - Exceptions\n00:00:52 - SyntaxError\n00:03:29 - ValueError\n00:08:52 - try, except\n00:14:18 - NameError\n00:18:35 - else\n00:22:40 - Reprompting, break\n00:29:50 - get_int\n00:35:48 - pass\n00:41:32 - Function Arguments\n00:43:52 - Conclusion\n\nAn introduction to programming using a language…",
+    "seconds": 2676,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 4
+    }
+  },
+  {
+    "id": "MztLZWibctI",
+    "title": "CS50P - Lecture 4 - Libraries",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - Libraries\n00:00:54 - Modules\n00:03:13 - import\n00:07:35 - from\n00:11:23 - randint, shuffle\n00:17:01 - statistics\n00:19:13 - Command-line Arguments, sys\n00:32:59 - sys.exit\n00:40:55 - Slices\n00:44:41 - Packages, PyPI, pip\n00:47:10 - cowsay\n00:53:26 - APIs, requests, JSON\n01:10:06 -…",
+    "seconds": 4649,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 5
+    }
+  },
+  {
+    "id": "tIrcxwLqzjQ",
+    "title": "CS50P - Lecture 5 - Unit Tests",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - Unit Tests\n00:01:15 - Testing calculator.py\n00:10:20 - assert\n00:12:18 - AssertionError\n00:16:58 - pytest\n00:28:38 - Categories of Tests\n00:35:53 - Testing for Exceptions\n00:38:13 - Side Effects and Testing\n00:47:54 - Collections of Tests\n00:50:16 - Conclusion\n\nAn introduction to…",
+    "seconds": 3054,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 6
+    }
+  },
+  {
+    "id": "KD-Yoel6EVQ",
+    "title": "CS50P - Lecture 6 - File I/O",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - File I/O\n00:01:17 - lists\n00:05:54 - open\n00:13:55 - with\n00:21:39 - sorted\n00:29:31 - Comma-Separated Values\n00:46:37 - Sort Keys\n00:53:01 - Lambda Functions\n00:57:13 - csv Library\n01:02:17 - csv.reader\n01:07:49 - csv.DictReader\n01:14:05 - csv.writer\n01:16:28 - csv.DictWriter\n01:…",
+    "seconds": 5545,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 7
+    }
+  },
+  {
+    "id": "hy3sd9MOAcc",
+    "title": "CS50P - Lecture 7 - Regular Expressions",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - Regular Expressions\n00:01:16 - Validation without Regular Expressions\n00:10:45 - re Library\n00:14:04 - Regular Expression Patterns\n00:33:09 - Matching Start and End\n00:38:58 - Sets of Characters\n00:49:18 - Character Classes\n00:57:38 - Flags\n01:00:40 - Groups\n01:10:06 - Email Addre…",
+    "seconds": 7500,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 8
+    }
+  },
+  {
+    "id": "e4fwY9ZsxPw",
+    "title": "CS50P - Lecture 8 - Object-Oriented Programming",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - Object-Oriented Programming\n00:01:00 - Tuples\n00:18:39 - Dictionaries\n00:26:45 - Classes and Objects\n00:39:18 - Instance Methods\n00:59:49 - Validating Attributes\n01:04:25 - The String Method\n01:11:13 - Custom Methods\n01:15:33 - Properties, Getters and Setters\n01:38:49 - Types and…",
+    "seconds": 10062,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 9
+    }
+  },
+  {
+    "id": "6pgodt1mezg",
+    "title": "CS50P - Lecture 9 - Et Cetera",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50P, CS50's Introduction to Programming with Python. Enroll for free at https://cs50.edx.org/python. Slides, source code, and more at https://cs50.harvard.edu/python. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:24 - Et Cetera\n00:01:45 - set\n00:07:37 - global\n00:23:40 - Constants\n00:29:17 - Type Hints, mypy\n00:47:38 - Docstrings\n00:54:54 - argparse\n01:10:22 - Unpacking\n01:37:25 - map\n01:46:37 - List Comprehensions\n01:52:30 - filter\n01:58:34 - Dictionary Comprehensions\n02:05:20 - enumerate\n02:0…",
+    "seconds": 8944,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V": 10
+    }
+  },
+  {
+    "id": "Nn7EX3zkGUo",
+    "title": "CS50W - Introduction",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nThis course picks up where Harvard University's CS50 leaves off, diving more deeply into the design and implementation of web apps with Python, JavaScript, and SQL using frameworks like Django, React, and Bootstrap. Topics include database design, scalability, security, and user experience. Through hands-on projects, students learn to write…",
+    "seconds": 133,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 0
+    }
+  },
+  {
+    "id": "zFZrkCIc2Oc",
+    "title": "CS50W - Lecture 0 - HTML and CSS",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:15 - Web Programming\n00:03:41 - HTML\n00:37:14 - CSS\n01:25:06 - Responsive Design\n01:38:21 - Bootstrap\n01:47:54 - Sass\n\nThis course picks up where Harvard University's CS50 leaves off, diving more deeply into the design and implementation of web apps with Python, JavaScript, and SQL using frame…",
+    "seconds": 7412,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 1
+    }
+  },
+  {
+    "id": "NcoBAfJ6l2Q",
+    "title": "CS50W - Lecture 1 - Git",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:15 - Git\n00:04:47 - GitHub\n00:14:48 - Commits\n00:27:00 - Merge Conflicts\n00:36:38 - Branching\n\nThis course picks up where Harvard University's CS50 leaves off, diving more deeply into the design and implementation of web apps with Python, JavaScript, and SQL using frameworks like Django, React…",
+    "seconds": 3196,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 2
+    }
+  },
+  {
+    "id": "EOLPQdVj5Ac",
+    "title": "CS50W - Lecture 2 - Python",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:15 - Python\n00:03:07 - Variables\n00:07:11 - Formatting Strings\n00:08:50 - Conditions\n00:16:26 - Sequences and Loops\n00:35:55 - Functions\n00:38:09 - Modules\n00:41:33 - Object-Oriented Programming\n00:54:43 - Functional Programming\n01:02:30 - Exceptions\n\nThis course picks up where Harvard Univers…",
+    "seconds": 4062,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 3
+    }
+  },
+  {
+    "id": "w8q0C-C1js4",
+    "title": "CS50W - Lecture 3 - Django",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:15 - Web Applications\n00:02:07 - HTTP\n00:04:58 - Django\n00:11:10 - Routes\n00:28:46 - Templates\n00:53:06 - Tasks\n01:00:31 - Forms\n01:32:09 - Sessions\n\nThis course picks up where Harvard University's CS50 leaves off, diving more deeply into the design and implementation of web apps with Python,…",
+    "seconds": 5945,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 4
+    }
+  },
+  {
+    "id": "YzP164YANAU",
+    "title": "CS50W - Lecture 4 - SQL, Models and Migrations",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:15 - SQL\n00:08:03 - Tables\n00:14:23 - SQL Queries\n00:30:16 - Joining Tables\n00:49:14 - Django Models\n00:51:34 - Migrations\n00:53:50 - Shell\n01:11:16 - Django Admin\n01:19:09 - Many-to-Many Relationships\n01:40:20 - Users\n\nThis course picks up where Harvard University's CS50 leaves off, diving mo…",
+    "seconds": 6847,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 5
+    }
+  },
+  {
+    "id": "x5trGVMKTdY",
+    "title": "CS50W - Lecture 5 - JavaScript",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:15 - JavaScript\n00:05:05 - Events\n00:09:16 - Variables\n00:13:18 - querySelector\n00:22:53 - DOM Manipulation\n01:19:11 - Intervals\n01:21:27 - Local Storage\n01:29:38 - APIs\n\nThis course picks up where Harvard University's CS50 leaves off, diving more deeply into the design and implementation of w…",
+    "seconds": 6686,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 6
+    }
+  },
+  {
+    "id": "jrBhi8wbzPw",
+    "title": "CS50W - Lecture 6 - User Interfaces",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:15:00 - User Interfaces\n00:01:09 - Single Page Applications\n00:19:03 - Scroll\n00:32:21 - Animation\n00:52:37 - React\n\nThis course picks up where Harvard University's CS50 leaves off, diving more deeply into the design and implementation of web apps with Python, JavaScript, and SQL using frameworks…",
+    "seconds": 6015,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 7
+    }
+  },
+  {
+    "id": "WbRDkJ4lPdY",
+    "title": "CS50W - Lecture 7 - Testing and CI/CD",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:15 - Testing\n00:01:47 - Assert\n00:15:23 - Unit Testing\n00:21:20 - Django Testing\n00:42:40 - Selenium\n00:57:15 - CI/CD\n01:03:28 - GitHub Actions\n01:18:51 - Docker\n\nThis course picks up where Harvard University's CS50 leaves off, diving more deeply into the design and implementation of web apps…",
+    "seconds": 5639,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 8
+    }
+  },
+  {
+    "id": "6PWTxRGh_dk",
+    "title": "CS50W - Lecture 8 - Scalability and Security",
+    "channel": "CS50",
+    "channel_id": "UCcabW7890RKJzL968QWEykA",
+    "description": "This is CS50W, CS50's Web Programming with Python and JavaScript. Register for free at https://cs50.edx.org/web. Slides and source code at https://cs50.harvard.edu/web. Playlist at https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu.\n\nTABLE OF CONTENTS\n\n00:00:00 - Introduction\n00:00:15 - Scalability\n00:04:48 - Scaling\n00:07:00 - Load Balancing\n00:18:50 - Autoscaling\n00:23:34 - Scaling Databases\n00:35:16 - Caching\n00:44:48 - Security\n00:47:23 - HTML\n00:52:02 - HTTPS\n01:00:32 - Databases\n01:11:00 - JavaScript\n01:22:11 - What's next?\n\nThis course picks up where Harvard Unive…",
+    "seconds": 5266,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu": 9
+    }
+  },
+  {
+    "id": "ZK3O402wf1c",
+    "title": "Lec 1 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 1: The Geometry of Linear Equations.\nView the complete course at: http://ocw.mit.edu/18-06S05 \n\nLicense: Creative Commons BY-NC-SA \nMore information at http://ocw.mit.edu/terms \nMore courses at http://ocw.mit.edu",
+    "seconds": 2389,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 0
+    }
+  },
+  {
+    "id": "QVKj3LADCnA",
+    "title": "2. Elimination with Matrices.",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n2. Elimination with Matrices.\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2862,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 1
+    }
+  },
+  {
+    "id": "FX4C-JpTFgY",
+    "title": "3. Multiplication and Inverse Matrices",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n3. Multiplication and Inverse Matrices\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2809,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 2
+    }
+  },
+  {
+    "id": "5hO3MrzPa0A",
+    "title": "Lec 4 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 4: Factorization into A = LU\nThere is finally a better version of this lecture! https://www.youtube.com/watch?v=MsIvs_6vC38&index=4&list=PLE7DDD91010BC51F8\nView the complete course: http://ocw.mit.edu/18-06S05\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3021,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 3
+    }
+  },
+  {
+    "id": "JibVXBElKL0",
+    "title": "5. Transposes, Permutations, Spaces R^n",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n5. Transposes, Permutations, Spaces R^n\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2862,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 4
+    }
+  },
+  {
+    "id": "8o5Cmfpeo6g",
+    "title": "6. Column Space and Nullspace",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n6. Column Space and Nullspace\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2761,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 5
+    }
+  },
+  {
+    "id": "VqP2tREMvt0",
+    "title": "7. Solving Ax = 0: Pivot Variables, Special Solutions",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n7. Solving Ax = 0: Pivot Variables, Special Solutions\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2600,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 6
+    }
+  },
+  {
+    "id": "9Q1q7s1jTzU",
+    "title": "8. Solving Ax = b: Row Reduced Form R",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n8. Solving Ax = b: Row Reduced Form R\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2840,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 7
+    }
+  },
+  {
+    "id": "yjBerM5jWsc",
+    "title": "9. Independence, Basis, and Dimension",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n9. Independence, Basis, and Dimension\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 3014,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 8
+    }
+  },
+  {
+    "id": "nHlE7EgJFds",
+    "title": "10. The Four Fundamental Subspaces",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n10. The Four Fundamental Subspaces\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2960,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 9
+    }
+  },
+  {
+    "id": "2IdtqGM6KWU",
+    "title": "11. Matrix Spaces; Rank 1; Small World Graphs",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n11. Matrix Spaces; Rank 1; Small World Graphs\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2756,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 10
+    }
+  },
+  {
+    "id": "6-wh6yvk6uc",
+    "title": "12. Graphs, Networks, Incidence Matrices",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n12. Graphs, Networks, Incidence Matrices\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2877,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 11
+    }
+  },
+  {
+    "id": "l88D4r74gtM",
+    "title": "13. Quiz 1 Review",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n13. Quiz 1 Review\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2860,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 12
+    }
+  },
+  {
+    "id": "YzZUIYRCE38",
+    "title": "14. Orthogonal Vectors and Subspaces",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n14. Orthogonal Vectors and Subspaces\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2988,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 13
+    }
+  },
+  {
+    "id": "Y_Ac6KiQ1t0",
+    "title": "15. Projections onto Subspaces",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n15. Projections onto Subspaces\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2931,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 14
+    }
+  },
+  {
+    "id": "osh80YCg_GM",
+    "title": "16. Projection Matrices and Least Squares",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n16. Projection Matrices and Least Squares\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2885,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 15
+    }
+  },
+  {
+    "id": "uNsCkP9mgRk",
+    "title": "Lec 17 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 17: Orthogonal Matrices and Gram-Schmidt.\nView the complete course at: http://ocw.mit.edu/18-06S05 \n\nLicense: Creative Commons BY-NC-SA \nMore information at http://ocw.mit.edu/terms \nMore courses at http://ocw.mit.edu",
+    "seconds": 2965,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 16
+    }
+  },
+  {
+    "id": "srxexLishgY",
+    "title": "18. Properties of Determinants",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n18. Properties of Determinants\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2952,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 17
+    }
+  },
+  {
+    "id": "23LLB9mNJvc",
+    "title": "19. Determinant Formulas and Cofactors",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n19. Determinant Formulas and Cofactors\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 3197,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 18
+    }
+  },
+  {
+    "id": "QNpj-gOXW9M",
+    "title": "20. Cramer's Rule, Inverse Matrix, and Volume",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n20. Cramer's Rule, Inverse Matrix, and Volume\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 3061,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 19
+    }
+  },
+  {
+    "id": "lXNXrLcoerU",
+    "title": "Lec 21 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 21: Eigenvalues and Eigenvectors.\nView the complete course at: http://ocw.mit.edu/18-06S05 \n\nLicense: Creative Commons BY-NC-SA \nMore information at http://ocw.mit.edu/terms \nMore courses at http://ocw.mit.edu",
+    "seconds": 3083,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 20
+    }
+  },
+  {
+    "id": "13r9QY6cmjc",
+    "title": "22. Diagonalization and Powers of A",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n22. Diagonalization and Powers of A\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 3110,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 21
+    }
+  },
+  {
+    "id": "IZqwi0wJovM",
+    "title": "23. Differential Equations and exp(At)",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n23. Differential Equations and exp(At)\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 3063,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 22
+    }
+  },
+  {
+    "id": "8MF3pz-oYHo",
+    "title": "Lec 24 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 24: Markov Matrices; Fourier Series.*\n\n* NOTE: the audio is in the right channel only. If you hear no audio, you are listening only to the left channel.\n\nView the complete course at: http://ocw.mit.edu/18-06S05 \n\nLicense: Creative Commons BY-NC-SA \nMore information at http://ocw.mit.edu/terms \nMore courses at http://ocw.mit.edu",
+    "seconds": 3072,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 23
+    }
+  },
+  {
+    "id": "sFxA8eIS6tA",
+    "title": "Lec 24b  | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 24b : Quiz 2 Review.*\n\n* NOTE: the audio is in the right channel only. If you hear no audio, you are listening only to the left channel.\n\nView the complete course at: http://ocw.mit.edu/18-06S05 \n\nLicense: Creative Commons BY-NC-SA \nMore information at http://ocw.mit.edu/terms \nMore courses at http://ocw.mit.edu",
+    "seconds": 2900,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 24
+    }
+  },
+  {
+    "id": "umt6BB1nJ4w",
+    "title": "Lec 25 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 25: Symmetric Matrices and Positive Definiteness.*\n* NOTE: the audio is in the right channel only. If you hear no audio, you are listening only to the left channel.\nView the complete course at: http://ocw.mit.edu/18-06S05 \n\nLicense: Creative Commons BY-NC-SA \nMore information at http://ocw.mit.edu/terms \nMore courses at http://ocw.mit.edu",
+    "seconds": 2632,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 25
+    }
+  },
+  {
+    "id": "M0Sa8fLOajA",
+    "title": "26. Complex Matrices; Fast Fourier Transform",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n26. Complex Matrices; Fast Fourier Transform\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2872,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 26
+    }
+  },
+  {
+    "id": "vF7eyJ2g3kU",
+    "title": "27. Positive Definite Matrices and Minima",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n27. Positive Definite Matrices and Minima\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 3040,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 27
+    }
+  },
+  {
+    "id": "z_zYQHmrh08",
+    "title": "Lec 28 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 28: Similar Matrices and Jordan Form.\r\n\r\nView the complete course at: http://ocw.mit.edu/18-06S05 \r\n\r\nLicense: Creative Commons BY-NC-SA \r\nMore information at http://ocw.mit.edu/terms \r\nMore courses at http://ocw.mit.edu",
+    "seconds": 2756,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 28
+    }
+  },
+  {
+    "id": "Nx0lRBaXoz4",
+    "title": "Lec 29 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 29: Singular Value Decomposition.\nView the complete course at: http://ocw.mit.edu/18-06S05 \n\nLicense: Creative Commons BY-NC-SA \nMore information at http://ocw.mit.edu/terms \nMore courses at http://ocw.mit.edu",
+    "seconds": 2495,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 29
+    }
+  },
+  {
+    "id": "Ts3o2I8_Mxc",
+    "title": "30. Linear Transformations and Their Matrices",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n30. Linear Transformations and Their Matrices\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2967,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 30
+    }
+  },
+  {
+    "id": "vGkn-3NFGck",
+    "title": "Lec 31 | MIT 18.06 Linear Algebra, Spring 2005",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 31: Change of Basis; Image Compression.\r\n\r\nView the complete course at: http://ocw.mit.edu/18-06S05 \r\n\r\nLicense: Creative Commons BY-NC-SA \r\nMore information at http://ocw.mit.edu/terms \r\nMore courses at http://ocw.mit.edu",
+    "seconds": 3014,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 31
+    }
+  },
+  {
+    "id": "HgC1l_6ySkc",
+    "title": "32. Quiz 3 Review",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n32. Quiz 3 Review\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2826,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 32
+    }
+  },
+  {
+    "id": "Go2aLo7ZOlU",
+    "title": "33. Left and Right Inverses; Pseudoinverse",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n33. Left and Right Inverses; Pseudoinverse\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2513,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 33
+    }
+  },
+  {
+    "id": "RWvi4Vx4CDc",
+    "title": "34. Final Course Review",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 18.06 Linear Algebra, Spring 2005\nInstructor: Gilbert Strang\nView the complete course: http://ocw.mit.edu/18-06S05\nYouTube Playlist: https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8\n\n34. Final Course Review\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2606,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL49CF3715CB9EF31D": 34
+    }
+  },
+  {
+    "id": "nykOeWgQcHM",
+    "title": "1. What is Computation?",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nInstructor: Dr. Ana Bell\nView the complete course: https://ocw.mit.edu/6-0001F16\nYouTube Playlist: https://www.youtube.com/playlist?list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA\n\nIn this lecture, Dr. Bell introduces the theory of computation and explains some aspects of computational thinking. Programming languages are discussed, with an emphasis on basic Python syntax and data structures.\n\nLicense: Creative Commons BY-NC-SA\nMore information at https://ocw.mit.edu/terms\nMore courses at https://ocw.mit.edu",
+    "seconds": 2586,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 0
+    }
+  },
+  {
+    "id": "Y6J8I056Ffw",
+    "title": "Shell vs. Editor",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question explains the difference between the IDLE python environment and the shell.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 80,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 1
+    }
+  },
+  {
+    "id": "F-_PKUUM-qY",
+    "title": "Python vs. Math",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question explains what mathematical statements are and are not valid in python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 97,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 2
+    }
+  },
+  {
+    "id": "EFCdr_43qmU",
+    "title": "Bindings",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question explains variable bindings and the order of operations in python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 100,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 3
+    }
+  },
+  {
+    "id": "0jljZRnHwOI",
+    "title": "2. Branching and Iteration",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nIn this lecture, Dr. Bell introduces strings and indentation in Python, then discusses basic features of programmatic logic, such as branching, conditionals, iteration, and loops.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2611,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 4
+    }
+  },
+  {
+    "id": "w4uxYDPsjbw",
+    "title": "Strings",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class exercise demonstrates working with strings in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 53,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 5
+    }
+  },
+  {
+    "id": "lniF6ys2CIk",
+    "title": "Comparisons",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class exercise demonstrates how conditionals and comparisons work in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 83,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 6
+    }
+  },
+  {
+    "id": "jjbWNcIjmzc",
+    "title": "Branching",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates how conditional branching works in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 66,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 7
+    }
+  },
+  {
+    "id": "P-0w8xWcnDQ",
+    "title": "While Loops",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates While Loops in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 111,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 8
+    }
+  },
+  {
+    "id": "mrvBnZIEsZY",
+    "title": "For Loops",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates For Loops and Break statements in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 115,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 9
+    }
+  },
+  {
+    "id": "SE4P7IVCunE",
+    "title": "3. String Manipulation, Guess and Check, Approximations, Bisection",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nIn this lecture, Dr. Bell discusses string manipulation, guess-and-check algorithms, approximate solution methods, and bisection search.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2702,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 10
+    }
+  },
+  {
+    "id": "-jjUoTiaSHw",
+    "title": "String Manipulations",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates the use of string indices in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 185,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 11
+    }
+  },
+  {
+    "id": "4WtaFLayz_w",
+    "title": "For Loops With Strings",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates how loops can be used with strings in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 259,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 12
+    }
+  },
+  {
+    "id": "MjbuarJ7SE0",
+    "title": "4. Decomposition, Abstraction, and Functions",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nIn this lecture, Dr. Bell discusses program structuring, functions, specifications, scoping, and the difference between the \"return\" and \"print\" keywords in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2469,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 13
+    }
+  },
+  {
+    "id": "4gPwo38MNss",
+    "title": "Function Calls",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates the differences between Print and Return statements in function construction in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 155,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 14
+    }
+  },
+  {
+    "id": "QaOHeMnpnmU",
+    "title": "Functions as Arguments",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates how functions can be used as arguments in other functions in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 213,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 15
+    }
+  },
+  {
+    "id": "RvRKT-jXvko",
+    "title": "5. Tuples, Lists, Aliasing, Mutability, and Cloning",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nIn this lecture, Dr. Bell introduces compound data types, such as lists and tuples, and explains the concepts of aliasing, mutability, and cloning.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2488,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 16
+    }
+  },
+  {
+    "id": "ncpb4wIsQu8",
+    "title": "Tuples",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates tuples in Python, including the difference between tuples and strings.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 209,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 17
+    }
+  },
+  {
+    "id": "zYVWQpCitKQ",
+    "title": "Simple Lists",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates basic list operations in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 169,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 18
+    }
+  },
+  {
+    "id": "SrkqbLOQcEo",
+    "title": "List Operations",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class exercise demonstrates more simple list operations in Python, including indexing, extending, sorting, and deleting.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 186,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 19
+    }
+  },
+  {
+    "id": "FKp-6sojt9A",
+    "title": "List Aliasing/Mutation",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class exercise demonstrates list how aliasing affects other list operations in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 115,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 20
+    }
+  },
+  {
+    "id": "WPSeyjX1-4s",
+    "title": "6. Recursion and Dictionaries",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Prof. Eric Grimson\n\nIn this lecture, Prof. Grimson introduces the concept of recursion and the Python dictionary data type.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2902,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 21
+    }
+  },
+  {
+    "id": "9H6muyZjms0",
+    "title": "7. Testing, Debugging, Exceptions, and Assertions",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nIn this lecture, Dr. Bell discusses testing, debugging, and exceptions and assertion statements in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2493,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 22
+    }
+  },
+  {
+    "id": "5McjE8e5gIg",
+    "title": "Black Box and Glass Box Testing",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question explains aspects of testing, including path-completeness and boundary conditions.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 124,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 23
+    }
+  },
+  {
+    "id": "-wz4iU2V-Yo",
+    "title": "Errors",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates error codes in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 76,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 24
+    }
+  },
+  {
+    "id": "0Whyfs88TYE",
+    "title": "Exceptions",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates the use of exceptions in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 161,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 25
+    }
+  },
+  {
+    "id": "-DP1i2ZU9gk",
+    "title": "8. Object Oriented Programming",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nIn this lecture, Dr. Bell introduces Object Oriented Programming and discusses its representation in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2504,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 26
+    }
+  },
+  {
+    "id": "vqn_yk5aFcI",
+    "title": "Class Definition",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates class definitions in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 50,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 27
+    }
+  },
+  {
+    "id": "2__KumJsGXc",
+    "title": "Class Instance",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question explains the how a class instance is initialized in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 141,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 28
+    }
+  },
+  {
+    "id": "goalLDamePE",
+    "title": "Methods",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class exercise demonstrates class method construction in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 86,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 29
+    }
+  },
+  {
+    "id": "_ax4eNMI9Dw",
+    "title": "Method Call",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis question explains the how a class method changes a attribute is altered in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 107,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 30
+    }
+  },
+  {
+    "id": "qq7I2MQNrtU",
+    "title": "Special Methods",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates how a custom class method can be constructed in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 132,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 31
+    }
+  },
+  {
+    "id": "FlGjISF3l78",
+    "title": "9. Python Classes and Inheritance",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nIn this lecture, Dr. Bell continues the discussion of Object Oriented Programming in Python, with an emphasis on data control, inheritance, and subclasses.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2848,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 32
+    }
+  },
+  {
+    "id": "C_pgH5QhIZ8",
+    "title": "Getters and Setters",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question explains how and why class attribute getters and setters are important in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 105,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 33
+    }
+  },
+  {
+    "id": "8s0d87sjy1A",
+    "title": "Subclass",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Dr. Ana Bell\n\nThis in-class question demonstrates how subclasses are constructed in Python.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 166,
+    "topic": "Computer science",
+    "short": true,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 34
+    }
+  },
+  {
+    "id": "o9nW0uBqvEo",
+    "title": "10. Understanding Program Efficiency, Part 1",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Prof. Eric Grimson\n\nIn this lecture, Prof. Grimson introduces algorithmic complexity, a rough measure of the efficiency of a program. He then discusses Big \"Oh\" notation and different complexity classes.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3086,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 35
+    }
+  },
+  {
+    "id": "7lQXYl_L28w",
+    "title": "11. Understanding Program Efficiency, Part 2",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Prof. Eric Grimson\n\nIn this lecture, Prof. Grimson continues discussing different classes of algorithmic complexity, including logarithmic complexity, polynomial complexity, and exponential complexity.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2953,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 36
+    }
+  },
+  {
+    "id": "6LOwPhPDwVc",
+    "title": "12. Searching and Sorting",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.0001 Introduction to Computer Science and Programming in Python, Fall 2016\nView the complete course: http://ocw.mit.edu/6-0001F16\nInstructor: Prof. Eric Grimson\n\nIn this lecture, Prof. Grimson explains basic search and sort algorithms, including linear search, bisection search, bubble sort, selection sort, and merge sort.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2912,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA": 37
+    }
+  },
+  {
+    "id": "2P-yW7LQr08",
+    "title": "1. Course Overview, Interval Scheduling",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas gives an overview of the course and introduces an algorithm for optimal interval scheduling.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 5015,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 0
+    }
+  },
+  {
+    "id": "EzeYI7p9MjU",
+    "title": "2. Divide & Conquer: Convex Hull, Median Finding",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas introduces divide-and-conquer algorithms and problems that can be solved using divide-and-conquer approaches.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4835,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 1
+    }
+  },
+  {
+    "id": "09vU-wVwW3U",
+    "title": "R1. Matrix Multiplication and the Master Theorem",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Ling Ren\n\nIn this recitation, problems related to matrix multiplication and weighted interval scheduling are discussed.\n\nChapters\n00:00 Title slate\n00:20 Recitation intro\n02:16 Weighted Interval Scheduling\n22:40 Strassen algorithm\n33:13 Master Theorem\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3226,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 2
+    }
+  },
+  {
+    "id": "iTMn0Kt18tg",
+    "title": "3. Divide & Conquer: FFT",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine continues with divide and conquer algorithms, introducing the fast fourier transform.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4852,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 3
+    }
+  },
+  {
+    "id": "TOb1tuEZ2X4",
+    "title": "R2. 2-3 Trees and B-Trees",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Amartya Shankha Biswas\n\nIn this recitation, problems related to 2-3 Trees and B-Trees are discussed.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 1845,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 4
+    }
+  },
+  {
+    "id": "hmReJCupbNU",
+    "title": "4. Divide & Conquer: van Emde Boas Trees",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine introduces the van Emde Boas Tree data structure and its uses.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4815,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 5
+    }
+  },
+  {
+    "id": "3MpzavN3Mco",
+    "title": "5. Amortization: Amortized Analysis",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine introduces analysis techniques for data structures, and the implementation of algorithms based on this analysis.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4553,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 6
+    }
+  },
+  {
+    "id": "cNB2lADK3_s",
+    "title": "6. Randomization: Matrix Multiply, Quicksort",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas introduces randomized algorithms, looking at solving sorting problems with this new tool.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4912,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 7
+    }
+  },
+  {
+    "id": "QPk8MUtq5yA",
+    "title": "R4. Randomized Select and Randomized Quicksort",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Ling Ren\n\nIn this recitation, problems related to Randomized Select and Randomized Quicksort are discussed.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2370,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 8
+    }
+  },
+  {
+    "id": "2g9OSRKJuzM",
+    "title": "7. Randomization: Skip Lists",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas continues with randomization, introducing skip lists as a randomized data structure.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4856,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 9
+    }
+  },
+  {
+    "id": "z0lJ2k0sl1g",
+    "title": "8. Randomization: Universal & Perfect Hashing",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine reviews hashing in the context of randomized algorithms.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4911,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 10
+    }
+  },
+  {
+    "id": "krZI60lKPek",
+    "title": "R5. Dynamic Programming",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Ling Ren\n\nIn this recitation, problems related to dynamic programming are discussed.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3123,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 11
+    }
+  },
+  {
+    "id": "xVka6z1hu-I",
+    "title": "9. Augmentation: Range Trees",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine covers the augmentation of data structures, updating common structures to store additional information.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 5074,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 12
+    }
+  },
+  {
+    "id": "Tw1k46ywN6E",
+    "title": "10. Dynamic Programming: Advanced DP",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas introduces the concept of dynamic programming.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4808,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 13
+    }
+  },
+  {
+    "id": "NzgFUwOaoIw",
+    "title": "11. Dynamic Programming: All-Pairs Shortest Paths",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine covers different algorithmic solutions for the All-Pairs Shortest Paths problem.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4909,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 14
+    }
+  },
+  {
+    "id": "tKwnms5iRBU",
+    "title": "12. Greedy Algorithms: Minimum Spanning Tree",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine introduces greedy algorithms, which make locally-best choices without regards to the future.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4930,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 15
+    }
+  },
+  {
+    "id": "-QcPo_DWJk4",
+    "title": "R6. Greedy Algorithms",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Amartya Shankha Biswas\n\nIn this recitation, problems related to greedy algorithms are discussed.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 1344,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 16
+    }
+  },
+  {
+    "id": "VYZGlgzr_As",
+    "title": "13. Incremental Improvement: Max Flow, Min Cut",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas introduces network flow, and the Max Flow, Min Cut algorithm.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4978,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 17
+    }
+  },
+  {
+    "id": "8C_T4iTzPCU",
+    "title": "14. Incremental Improvement: Matching",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas continues with the topic of network flow.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4952,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 18
+    }
+  },
+  {
+    "id": "0CdxkgAjsDA",
+    "title": "R7. Network Flow and Matching",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Ling Ren\n\nIn this recitation, problems related to Network Flow and Matching are discussed.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3072,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 19
+    }
+  },
+  {
+    "id": "WwMz2fJwUCg",
+    "title": "15. Linear Programming: LP, reductions, Simplex",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas introduces linear programming.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4947,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 20
+    }
+  },
+  {
+    "id": "eHZifpgyH_4",
+    "title": "16. Complexity: P, NP, NP-completeness, Reductions",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine introduces NP-completeness.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 5125,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 21
+    }
+  },
+  {
+    "id": "G7mqtB6npfE",
+    "title": "R8. NP-Complete Problems",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Amartya Shankha Biswas\n\nIn this recitation, problems related to NP-Completeness are discussed.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2747,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 22
+    }
+  },
+  {
+    "id": "MEz1J9wY2iM",
+    "title": "17. Complexity: Approximation Algorithms",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas introduces approximation algorithms in the context of NP-hard problems.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4868,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 23
+    }
+  },
+  {
+    "id": "4q-jmGrmxKs",
+    "title": "18. Complexity: Fixed-Parameter Algorithms",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine tackles NP-hard problems using fixed-parameter algorithms.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4663,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 24
+    }
+  },
+  {
+    "id": "zM5MW5NKZJg",
+    "title": "R9. Approximation Algorithms: Traveling Salesman Problem",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Amartya Shankha Biswas\n\nIn this recitation, problems related to approximation algorithms are discussed, namely the traveling salesman problem.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 1919,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 25
+    }
+  },
+  {
+    "id": "mUBmcbbJNf4",
+    "title": "19. Synchronous Distributed Algorithms: Symmetry-Breaking. Shortest-Paths Spanning Trees",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Nancy Ann Lynch\n\nIn this lecture, Professor Lynch introduces synchronous distributed algorithms.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4654,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 26
+    }
+  },
+  {
+    "id": "EQjwWn-WrdI",
+    "title": "20. Asynchronous Distributed Algorithms: Shortest-Paths Spanning Trees",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nComplete course playlist: https://www.youtube.com/watch?v=2P-yW7LQr08&list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp\nInstructor: Nancy Ann Lynch\n\nIn this lecture, Professor Lynch introduces asynchronous distributed algorithms.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4323,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 27
+    }
+  },
+  {
+    "id": "w_-SX4vR53M",
+    "title": "R10. Distributed Algorithms",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Ling Ren\n\nIn this recitation, problems related to distributed algorithms are discussed.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3019,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 28
+    }
+  },
+  {
+    "id": "KqqOXndnvic",
+    "title": "21. Cryptography: Hash Functions",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas covers the basics of cryptography, including desirable properties of cryptographic functions, and their applications to security.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4921,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 29
+    }
+  },
+  {
+    "id": "9TNI2wHmaeI",
+    "title": "22. Cryptography: Encryption",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Srinivas Devadas\n\nIn this lecture, Professor Devadas continues with cryptography, introducing encryption methods.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 5055,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 30
+    }
+  },
+  {
+    "id": "ZLOhV4XQ_tI",
+    "title": "R11. Cryptography: More Primitives",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Ling Ren\n\nIn this recitation, problems related to cryptography are discussed.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2970,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 31
+    }
+  },
+  {
+    "id": "CSqbjfCCLrU",
+    "title": "23. Cache-Oblivious Algorithms: Medians & Matrices",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine introduces cache-oblivious algorithms.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4828,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 32
+    }
+  },
+  {
+    "id": "C6EWVBNCxsc",
+    "title": "24. Cache-Oblivious Algorithms: Searching & Sorting",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "MIT 6.046J Design and Analysis of Algorithms, Spring 2015\nView the complete course: http://ocw.mit.edu/6-046JS15\nInstructor: Erik Demaine\n\nIn this lecture, Professor Demaine continues with cache-oblivious algorithms, including their applications in searching and sorting.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 4661,
+    "topic": "Computer science",
+    "short": false,
+    "playlists": {
+      "PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp": 33
+    }
+  },
+  {
+    "id": "7K1sB05pE0A",
+    "title": "Lec 1 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 01: Derivatives, slope, velocity, rate of change\n*Note: this video was revised, raising the audio levels.\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3093,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 0
+    }
+  },
+  {
+    "id": "ryLdyDrBfvI",
+    "title": "Lec 2 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Limits, continuity; Trigonometric limits\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3167,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 1
+    }
+  },
+  {
+    "id": "kCPVBl953eY",
+    "title": "Lec 3 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Instructor: Prof. David Jerison\nDerivatives of products, quotients, sine, cosine\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2995,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 2
+    }
+  },
+  {
+    "id": "4sTKcvYMNxk",
+    "title": "Lec 4 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Chain rule\nHigher derivatives\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2763,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 3
+    }
+  },
+  {
+    "id": "5q_3FDOkVRQ",
+    "title": "Lec 5 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Implicit differentiation, inverses\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2941,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 4
+    }
+  },
+  {
+    "id": "9v25gg2qJYE",
+    "title": "Lec 6 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Exponential and log; Logarithmic differentiation; hyperbolic functions\nNote: More on \"exponents continued\" in lecture 7\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2877,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 5
+    }
+  },
+  {
+    "id": "eHJuAByQf5A",
+    "title": "Lec 7: Exam 1 review | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Hyperbolic functions (cont.) and exam 1 review\n* Note: the review for the exam in lecture 7 is not comprehensive because the students already have practice exams available to them. Lecture 8 is Exam 1, so no video was recorded.\n\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3053,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 6
+    }
+  },
+  {
+    "id": "BSAA0akmPEU",
+    "title": "Lec 9 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 09: Linear and quadratic approximations\nView the complete course at: http://ocw.mit.edu/18-01F06\n*Note:  Lecture 8 is Exam 1, so no video was recorded.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2808,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 7
+    }
+  },
+  {
+    "id": "eRCN3daFCmU",
+    "title": "Lec 10 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 10: Approximations (cont.); curve sketching\n*Note: this video was revised, raising the video brightness.\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3104,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 8
+    }
+  },
+  {
+    "id": "twzGBqPeW0M",
+    "title": "Lec 11 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 11: Max-min problems\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2982,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 9
+    }
+  },
+  {
+    "id": "YN7k_bXXggY",
+    "title": "Lec 12 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 12: Related rates\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2996,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 10
+    }
+  },
+  {
+    "id": "sRIDVAcoG5A",
+    "title": "Lec 13 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 13: Newton's method and other applications\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3203,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 11
+    }
+  },
+  {
+    "id": "4Q37iOyBq44",
+    "title": "Lec 14 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 14: Mean value theorem; Inequalities\r\n\r\nView the complete course at: http://ocw.mit.edu/18-01F06\r\n\r\nLicense: Creative Commons BY-NC-SA\r\nMore information at http://ocw.mit.edu/terms\r\nMore courses at http://ocw.mit.edu",
+    "seconds": 2982,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 12
+    }
+  },
+  {
+    "id": "-MI0b4h3rS0",
+    "title": "Lec 15 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 15: Differentials, antiderivatives\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2933,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 13
+    }
+  },
+  {
+    "id": "60VGKnYBpbg",
+    "title": "Lec 16 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 16: Differential equations, separation of variables\r\n\r\n*Note: this video was revised, raising the video brightness.\r\n\r\n Lecture 17 is Exam 2, so no video was recorded.\r\n\r\nView the complete course at: http://ocw.mit.edu/18-01F06\r\n\r\nLicense: Creative Commons BY-NC-SA\r\nMore information at http://ocw.mit.edu/terms\r\nMore courses at http://ocw.mit.edu",
+    "seconds": 2725,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 14
+    }
+  },
+  {
+    "id": "hjZhPczMkL4",
+    "title": "Lec 18 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 18: Definite integrals\nView the complete course at: http://ocw.mit.edu/18-01F06\nLecture 17 is Exam 2, so no video was recorded.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2834,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 15
+    }
+  },
+  {
+    "id": "1RLctDS2hUQ",
+    "title": "Lec 19 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 19: First fundamental theorem of calculus\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2895,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 16
+    }
+  },
+  {
+    "id": "Pd2xP5zDsRw",
+    "title": "Lec 20 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 20: Second fundamental theorem\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2970,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 17
+    }
+  },
+  {
+    "id": "_JXPe2J069c",
+    "title": "Lec 21 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 21: Applications to logarithms and geometry\r\n\r\nView the complete course at: http://ocw.mit.edu/18-01F06\r\n\r\nLicense: Creative Commons BY-NC-SA\r\nMore information at http://ocw.mit.edu/terms\r\nMore courses at http://ocw.mit.edu",
+    "seconds": 3017,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 18
+    }
+  },
+  {
+    "id": "ShGBRUx2ub8",
+    "title": "Lec 22 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 22: Volumes by disks and shells\r\n\r\nView the complete course at: http://ocw.mit.edu/18-01F06\r\n\r\nLicense: Creative Commons BY-NC-SA\r\nMore information at http://ocw.mit.edu/terms\r\nMore courses at http://ocw.mit.edu",
+    "seconds": 2998,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 19
+    }
+  },
+  {
+    "id": "R9a_NHXrBcg",
+    "title": "Lec 23 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 23: Work, average value, probability\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2916,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 20
+    }
+  },
+  {
+    "id": "jBkXbAgMj6s",
+    "title": "Lec 24 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 24: Numerical integration\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 3030,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 21
+    }
+  },
+  {
+    "id": "zUEuKrxgHws",
+    "title": "Lec 25 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 25: Exam 3 review\nNote: Lecture 26 was an exam session. No video was recorded.\n\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2959,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 22
+    }
+  },
+  {
+    "id": "Bv9kVDcj7yo",
+    "title": "Lec 27 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 27: Trigonometric integrals and substitution\nInstructor: David Jerison\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2805,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 23
+    }
+  },
+  {
+    "id": "CXKoCMVqM9s",
+    "title": "Lec 28 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 28: Integration by inverse substitution; completing the square\r\n\r\nInstructor: David Jerison\r\n\r\nView the complete course at: http://ocw.mit.edu/18-01F06\r\n\r\nLicense: Creative Commons BY-NC-SA\r\nMore information at http://ocw.mit.edu/terms\r\nMore courses at http://ocw.mit.edu",
+    "seconds": 2909,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 24
+    }
+  },
+  {
+    "id": "HgEqXhsIq_g",
+    "title": "Lec 29 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 29: Partial fractions\nInstructor: David Jerison\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2918,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 25
+    }
+  },
+  {
+    "id": "aeXp1zC6Hls",
+    "title": "Lec 30 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 30: Integration by parts, reduction formulae\r\n\r\nInstructor: David Jerison\r\n\r\nView the complete course at: http://ocw.mit.edu/18-01F06\r\n\r\nLicense: Creative Commons BY-NC-SA\r\nMore information at http://ocw.mit.edu/terms\r\nMore courses at http://ocw.mit.edu",
+    "seconds": 3084,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 26
+    }
+  },
+  {
+    "id": "TpWQlKHPyJ4",
+    "title": "Lec 31 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 31: Parametric equations, arclength, surface area\nInstructor: David Jerison\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2725,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 27
+    }
+  },
+  {
+    "id": "XRkgBWbWvg4",
+    "title": "Lec 32 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 32: Polar coordinates; area in polar coordinates\nInstructor: David Jerison\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2963,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 28
+    }
+  },
+  {
+    "id": "BGE3wb7H2PA",
+    "title": "Lec 33 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 33: Exam 4 review\r\n\r\nInstructor: David Jerison\r\n\r\nView the complete course at: http://ocw.mit.edu/18-01F06\r\n\r\nLicense: Creative Commons BY-NC-SA\r\nMore information at http://ocw.mit.edu/terms\r\nMore courses at http://ocw.mit.edu",
+    "seconds": 2947,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 29
+    }
+  },
+  {
+    "id": "PNTnmH6jsRI",
+    "title": "Lec 35 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 35: Indeterminate forms - L'Hospital's rule\nInstructor: David Jerison\nView the complete course at: http://ocw.mit.edu/18-01F06\n\n*NOTE: Lecture 34 was an exam session.\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2923,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 30
+    }
+  },
+  {
+    "id": "KhwQKE_tld0",
+    "title": "Lec 36 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 36: Improper integrals\nInstructor: David Jerison\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2967,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 31
+    }
+  },
+  {
+    "id": "MK_0QHbUnIA",
+    "title": "Lec 37 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 37: Infinite series and convergence tests\r\n\r\nInstructor: David Jerison\r\n\r\nView the complete course at: http://ocw.mit.edu/18-01F06\r\n\r\nLicense: Creative Commons BY-NC-SA\r\nMore information at http://ocw.mit.edu/terms\r\nMore courses at http://ocw.mit.edu",
+    "seconds": 3012,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 32
+    }
+  },
+  {
+    "id": "wOHrNt9ScYs",
+    "title": "Lec 38 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 38: Taylor's series\nInstructor: David Jerison\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2851,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 33
+    }
+  },
+  {
+    "id": "--lPz7VFnKI",
+    "title": "Lec 39 | MIT 18.01 Single Variable Calculus, Fall 2007",
+    "channel": "MIT OpenCourseWare",
+    "channel_id": "UCEBb1b_L6zDS3xTUrIALZOw",
+    "description": "Lecture 39: Final review\nInstructor: David Jerison\nView the complete course at: http://ocw.mit.edu/18-01F06\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+    "seconds": 2354,
+    "topic": "Math",
+    "short": false,
+    "playlists": {
+      "PL590CCC2BC5AF3BC1": 34
+    }
+  },
+  {
+    "id": "P3FKHH2RzjI",
+    "title": "1. Introduction",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nProfessor Paul Bloom welcomes students and presents the course as a comprehensive introduction to the study of the human mind. Course readings and requirements are discussed. The five main branches of psychology are presented: neuroscience, which is a study of the mind by looking at the brain; developmental, which focuses on how people grow and learn; cognitive, which refers to the computational approach to studying the mind; social, which studies how people interact; and clinical, which examines mental health and mental illnesses.\n\n00:00 - Chapter 1. In…",
+    "seconds": 1777,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 0
+    }
+  },
+  {
+    "id": "vg01Q1BI4WM",
+    "title": "2. Foundations: This Is Your Brain",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis lecture introduces students to two broad theories of how the mind relates to the body. Dualism is the ubiquitous and intuitive feeling that our conscious mind is separate from our physical bodies, whereas Materialism is the idea that all of our mental states are caused by physical states of the brain. This lecture reviews arguments explaining why materialism has become the predominant theory of mind in psychology. This discussion is followed by a basic overview of the neurophysiology of the brain.\n\n00:00 - Chapter 1. The Brain, the Mind and Dualism…",
+    "seconds": 3199,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 1
+    }
+  },
+  {
+    "id": "7emS3ye3cVU",
+    "title": "3. Foundations: Freud",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis lecture introduces students to the theories of Sigmund Freud, including a brief biographical description and his contributions to the field of psychology. The limitations of his theories of psychoanalysis are covered in detail, as well as the ways in which his conception of the unconscious mind still operate in mainstream psychology today.\n\n00:00 - Chapter 1. Sigmund Freud in a Historical Context\n06:51 - Chapter 2. Unconscious Motivation: The Id, Ego and Superego\n13:45 - Chapter 3. Personality Development and Psychosexual Development\n20:32 - Chapter…",
+    "seconds": 3391,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 2
+    }
+  },
+  {
+    "id": "rCKK6r15fro",
+    "title": "4. Foundations: Skinner",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nProfessor Bloom opens with a brief discussion of the value and evolutionary basis of unconscious processing. The rest of this lecture introduces students to the theory of Behaviorism, particularly the work of prominent behaviorist, B. F. Skinner. Different types of learning are discussed in detail, as well as reasons why behaviorism has been largely displaced as an adequate theory of human mental life.\n\n00:00 - Chapter 1. A Brief Review on the Unconscious\n06:32 - Chapter 2. B. F. Skinner and Behaviorism\n11:45 - Chapter 3. Habituation: The Very Simplest F…",
+    "seconds": 3527,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 3
+    }
+  },
+  {
+    "id": "eznq75eBy2o",
+    "title": "5. What Is It Like to Be a Baby: The Development of Thought",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis lecture explores issues and ideas related to the branch of psychology known as cognitive development. It begins with an introduction of Piaget who, interested in the emergence of knowledge in general, studied children and the way they learn about the world in order to formulate his theories of cognitive development. This is followed by an introduction to the modern science of infant cognition. Finally, the question of the relationship between and the existence of different kinds of development is addressed.\n\n00:00 - Chapter 1. Jean Piaget, Stage The…",
+    "seconds": 2938,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 4
+    }
+  },
+  {
+    "id": "Uf9tlbMckS0",
+    "title": "6. How Do We Communicate?: Language in the Brain, Mouth",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nOne of the most uniquely human abilities is the capacity for creating and understanding language. This lecture introduces students to the major topics within the study of language: phonology, morphology, syntax and recursion. This lecture also describes theories of language acquisition, arguments for the specialization of language, and the commonalities observed in different languages across cultures.\n\n00:00 - Chapter 1. The Scientific Notion of Language and Structure\n15:53 - Chapter 2. Phonology: A System of Sounds\n24:07 - Chapter 3. Morphology: A Syste…",
+    "seconds": 3391,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 5
+    }
+  },
+  {
+    "id": "DmWrOUK2zgA",
+    "title": "7. Conscious of the Present; Conscious of the Past: Language",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis lecture finishes the discussion of language by briefly reviewing two additional topics: communication systems in non-human primates and other animals, and the relationship between language and thought. The majority of this lecture is then spent on introducing students to major theories and discoveries in the fields of perception, attention and memory. Topics include why we see certain visual illusions, why we don't always see everything we think we see, and the relationship between different types of memory.\n\n00:00 - Chapter 1. Non-Human Communicati…",
+    "seconds": 3583,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 6
+    }
+  },
+  {
+    "id": "Yuwqr5o58Z0",
+    "title": "8. Conscious of the Present; Conscious of the Past:",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nIn this lecture, Professor Bloom reviews the basic psychological research on memory. Specific topics covered include the different memory types, memory limitations, strategies that improve memory, and memory disorders. This lecture also includes a discussion of several important social implications for memory research, such as recovered memories, and the influence of suggestibility on eyewitness testimony.\n\n00:00 - Chapter 1. Distinctions Between Short-Term and Long-Term Memory\n13:22 - Chapter 2. How Structure and Organization Affects Long-Term Memory\n18…",
+    "seconds": 3583,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 7
+    }
+  },
+  {
+    "id": "kZoBgX8rScg",
+    "title": "9. Evolution, Emotion, and Reason: Love (Guest Lecture by Dr. Peter Salovey)",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nGuest lecturer Peter Salovey, Professor of Psychology and Dean of Yale College, introduces students to the dominant psychological theories of love and attraction. Specific topics include the different types of love, the circumstances that predict attraction, and the situations where people mistakenly attribute arousal for love.\n\n00:00 - Chapter 1. Introduction to Dr. Peter Salovey \n01:41 - Chapter 2. Defining Love and Its Permutations \n16:22 - Chapter 3. The Social Psychology of Love and Attraction\n43:53 - Chapter 4. Misattribution for the Causes of Arou…",
+    "seconds": 4173,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 8
+    }
+  },
+  {
+    "id": "AMsQfgV07vU",
+    "title": "10.  Evolution, Emotion, and Reason: Evolution and Rationality",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis lecture introduces students to the study of psychology from an evolutionary perspective, the idea that like the body, natural selection has shaped the development of the human mind. Prominent arguments for and against the theory of natural selection and its relationship to human psychology are reviewed. Students will hear several examples of how studying mental phenomenon from an evolutionary perspective can help constrain theories in psychology as well as explain many prevalent human instincts that underlie many of our most basic behaviors and deci…",
+    "seconds": 3589,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 9
+    }
+  },
+  {
+    "id": "8UySWKNjw5Y",
+    "title": "11. Evolution, Emotion, and Reason: Emotions, Part I",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis class is an introduction to the evolutionary analysis of human emotions, how they work, why they exist, and what they communicate. In particular, this lecture discusses three interesting case studies, that of happiness (e.g., smiling), fear and the emotions we feel towards our relatives. Finally, this lecture ends with a brief discussion of babies' emotional responses to their caregivers.\n\n00:00 - Chapter 1. The Different Functions of Emotions\n09:06 - Chapter 2. Phineas Gage and The Loss of Emotional Capacity\n15:45 - Chapter 3. Facial Expressions an…",
+    "seconds": 3195,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 10
+    }
+  },
+  {
+    "id": "i5IrSEIPdwk",
+    "title": "12. Evolution, Emotion, and Reason: Emotions, Part II",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nProfessor Bloom continues the discussion of emotions as useful evolutionary adaptations for dealing with our social environment. In particular, this lecture describes evolutionary explanations for several important emotional responses, such as the love between parents and their offspring, the gratitude we feel towards cooperative behaviors, the spite we feel for cheaters, and the cultural differences in feelings of revenge.\n\n00:00 - Chapter 1. Emotional Responses to Caregivers and Kin\n15:44 - Chapter 2. Question and Answer on Emotions Towards Kin\n18:14 -…",
+    "seconds": 3367,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 11
+    }
+  },
+  {
+    "id": "piDznzrNymE",
+    "title": "13. Why Are People Different?: Differences",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nWhy are people different from one another? This lecture addresses this question by reviewing the latest theories and research in psychology on two traits in particular: personality and intelligence. Students will hear about how these traits are measured, why they may differ across individuals and groups, and whether they are influenced at all by one's genes, parents or environment.\n\n00:00 - Chapter 1. Personality, Intelligence and Determining Difference\n13:53 - Chapter 2. Measuring Personality with \"The Big Five\"\n19:47 - Chapter 3. Defining and Measuring…",
+    "seconds": 3950,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 12
+    }
+  },
+  {
+    "id": "RCNgknc7Qv8",
+    "title": "14. What Motivates Us: Sex",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis lecture reviews what evolutionary theories and recent studies in psychology can tell us about sex and gender differences. Students will hear how psychology can help explain many of the differences that exist in whom we find attractive, what we desire in a mate, and sexual orientation.\n\n00:00 - Chapter 1. Addressing Morality and Inevitability on Evolution, Sex and Gender \n10:47 - Chapter 2. Basic Sex Ed\n19:22 - Chapter 3. Sex Differences Among Humans\n32:15 - Chapter 4. Beauty: An Average Face\n38:25 - Chapter 5. Social Factors for Sex Differences\n45:5…",
+    "seconds": 3168,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 13
+    }
+  },
+  {
+    "id": "xpmESnTeZP8",
+    "title": "15.  A Person in the World of People: Morality",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nProfessor Bloom provides an introduction to psychological theories of morality. Students will learn how research in psychology has helped answer some of the most central questions about human morality. For instance, which emotions are \"moral\" and why did these moral feelings evolve? What factors guide our moral judgments? And what factors predict when good people will do bad things?\n\n00:00 - Chapter 1. Kin Selection, Cooperation and Moral Feelings\n23:07 - Chapter 2. Moral Reasoning and Moral Judgments\n38:46 - Chapter 3. Milgram's Work in the Context of M…",
+    "seconds": 3677,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 14
+    }
+  },
+  {
+    "id": "jsrB5m3mL-A",
+    "title": "16.  A Person in the World of People: Self and Other, Part I",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis is the first of two lectures on social psychology, the study of how we think about ourselves, other people, and social groups. Students will hear about the famous \"six degrees of separation\" phenomenon and how it illuminates important individual differences in social connectedness. This lecture also reviews a number of important biases that greatly influence how we think of ourselves as well as other people.\n\n00:00 - Chapter 1. Social Psychology and Connections Between People \n15:56 - Chapter 2. Aspects of the Self: The Spotlight and Transparency Ef…",
+    "seconds": 3495,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 15
+    }
+  },
+  {
+    "id": "S6OfFaBWtx4",
+    "title": "17. A Person in the World of People: Self and Other, Part II;",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis lecture begins with the second half of the discussion on social psychology. Students will learn about several important factors influencing how we form impressions of others, including our ability to form rapid impressions about people. This discussion focuses heavily upon stereotypes, including a discussion of their utility, reliability, and the negative effects that even implicit stereotypes can incur.\n\nThe second half of the lecture introduces students to two prominent mysteries in the field of psychology. First, students will learn what is known…",
+    "seconds": 3893,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 16
+    }
+  },
+  {
+    "id": "rW79ZwDPKsY",
+    "title": "18. What Happens When Things Go Wrong: Mental Illness, Part I",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nProfessor Susan Nolen-Hoeksema describes how modern clinical psychology both identifies and treats various mental disorders. Particular focus is placed upon mood disorders such as bipolar disorder and depression, including current diagnostic criteria and current practices for treatment.\n\n00:00 - Chapter 1. Introduction to Dr Susan Nolen-Hoeksema\n01:36 - Chapter 2. Behavioral Criteria for Accessing Mental Disorders\n11:53 - Chapter 3. Unipolar Disorders\n21:30 - Chapter 4. Bipolar Disorders\n30:20 - Chapter 5. Statistics for Depression\n34:04 - Chapter 6. Bio…",
+    "seconds": 3267,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 17
+    }
+  },
+  {
+    "id": "4wtl3q87Rn8",
+    "title": "19.  What Happens When Things Go Wrong: Mental Illness, Part II",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThis lecture continues to cover one of the most salient areas within the field of psychology known as psychopathology, or clinical psychology. Following a discussion of the different ways of defining mental illness, Professor Bloom reviews several classes of clinical diagnoses including schizophrenia, anxiety disorders, dissociative disorders, and personality disorders. The lecture concludes with a brief introduction to therapy.\n\n00:00 - Chapter 1. Identifying Mental Illness\n11:30 - Chapter 2. Schizophrenia\n24:51 - Chapter 3. Anxiety Disorders\n30:35 - Ch…",
+    "seconds": 3408,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 18
+    }
+  },
+  {
+    "id": "7dep9KPWp3g",
+    "title": "20. The Good Life: Happiness",
+    "channel": "YaleCourses",
+    "channel_id": "UC4EY_qnSeAP1xGsh61eOoJA",
+    "description": "Introduction to Psychology (PSYC 110)\n\nThe last lecture in the course wraps up the discussion of clinical psychology with a discussion of treatment efficacy. Does therapy actually work? Professor Bloom summarizes the different types of influences that clinical interventions might have on people who receive therapy.\n\nProfessor Bloom ends with a review of one of the most interesting research topics in \"positive psychology,\" happiness. What makes us happy? How does happiness vary across person and culture? What is happiness for? Students will hear how the most recent research in psychology attem…",
+    "seconds": 2856,
+    "topic": "Psychology",
+    "short": false,
+    "playlists": {
+      "PL6A08EB4EEFF3E91F": 19
+    }
   }
 ]

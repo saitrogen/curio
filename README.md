@@ -89,3 +89,5 @@ unset CURIO_REVIEW_TOKEN
 ```
 
 Review the source and add approved links to `playlists.txt` or `courses.json`. The normal GitHub sync publishes the approved content.
+
+The **Coding for Grade 5** collection uses short demos from the official [Code.org CS Fundamentals video catalog](https://github.com/code-dot-org/code-dot-org/blob/staging/dashboard/config/videos.csv). The Eames Office and World Science Festival selections were discovered through [HackerTube](https://hackertube.org/categories) and are embedded from their original YouTube channels.

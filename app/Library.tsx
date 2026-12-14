@@ -76,14 +76,18 @@ export default function Library({ builtin, snapshot, icons, courses }: Props) {
     }).sort((a, b) => a.position - b.position).map(video => video.id),
   })).filter(course => course.videoIds.length > 0)
   const collections = [
-    { id: 'build', title: 'Build and experiment', topic: 'Hands-on', topics: ['Build & experiment'] },
-    { id: 'life', title: 'Useful things to know', topic: 'Everyday skills', topics: ['Life skills', 'Digital skills'] },
+    { id: 'coding-grade-5', title: 'Coding for Grade 5', topic: 'Beginner coding', topics: ['Beginner coding'],
+      description: 'Make a sprite move. Then practice loops, if statements, and debugging with Code.org.' },
+    { id: 'build', title: 'Build and experiment', topic: 'Hands-on', topics: ['Build & experiment'],
+      description: 'See how small design changes affect paper airplanes, balloon cars, and other projects.' },
+    { id: 'life', title: 'Useful things to know', topic: 'Everyday skills', topics: ['Life skills', 'Digital skills'],
+      description: 'Practical ideas for daily life, from tying a stronger shoelace knot to recognizing phishing.' },
     { id: 'iimb', title: 'IIM Bangalore course previews', topic: 'Business', topics: ['Business course previews'] },
     { id: 'space', title: 'Beyond Earth', topic: 'Space', topics: ['Space'] },
   ]
   for (const group of collections) {
     const videoIds = lessons.filter(video => group.topics.includes(video.topic)).map(video => video.id)
-    if (videoIds.length) playlists.push({ id: group.id, title: group.title, topic: group.topic, videoIds })
+    if (videoIds.length) playlists.push({ id: group.id, title: group.title, topic: group.topic, description: group.description, videoIds })
   }
   return <Curio lessons={lessons} icons={icons} playlists={playlists} />
 }

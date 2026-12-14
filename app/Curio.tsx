@@ -1,8 +1,9 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { channelKey, channelLinks, featuredChannels } from './channels';
+import { channelKey, channelLinks, featuredChannels, describeChannel } from './channels';
 import Suggest from './Suggest';
+import { PlaylistCards, ChannelCards, DiscoveryPaths } from './DiscoveryCards';
 
 export type Lesson = {
   id: string; title: string; channel: string; topic: string; min: number | null;
@@ -53,6 +54,8 @@ export default function Curio({ lessons: inputLessons, icons, playlists = [] }: 
   const [visibleCount, setVisibleCount] = useState(36);
   const [activePlaylist, setActivePlaylist] = useState<string | null>(null);
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
+  const [channelKind, setChannelKind] = useState('All');
+  const [channelMode, setChannelMode] = useState<'grid' | 'list'>('grid');
   const [activeChannel, setActiveChannel] = useState<string | null>(null);
   const [showFeed, setShowFeed] = useState(false);
   const [activeShort, setActiveShort] = useState(0);
@@ -96,17 +99,42 @@ export default function Curio({ lessons: inputLessons, icons, playlists = [] }: 
       else grouped.set(key, [video]);
     }
     const order = (key: string) => featuredChannels.includes(key) ? featuredChannels.indexOf(key) : featuredChannels.length;
-    return Array.from(grouped, ([key, videos]) => ({
-      key, videos, name: videos[0].channel.split(' · ')[0].trim(),
-      channelId: videos.find(video => video.channelId)?.channelId,
-    })).sort((a, b) => order(a.key) - order(b.key) || a.name.localeCompare(b.name));
+    return Array.from(grouped, ([key, videos]) => {
+      const topics = Array.from(new Set(videos.map(video => video.topic)));
+      return {
+        key, videos, name: videos[0].channel.split(' · ')[0].trim(),
+        channelId: videos.find(video => video.channelId)?.channelId,
+        count: videos.length, image: thumb(videos[0]), topics,
+        ...describeChannel(key, topics, videos.some(video => Boolean(video.collections))),
+      };
+    }).sort((a, b) => order(a.key) - order(b.key) || a.name.localeCompare(b.name));
   }, [lessons]);
   const selectedChannel = channels.find(channel => channel.key === activeChannel);
   const creatorUrl = selectedChannel?.channelId
     ? `https://www.youtube.com/channel/${selectedChannel.channelId}`
     : selectedChannel && Object.hasOwn(channelLinks, selectedChannel.key) ? channelLinks[selectedChannel.key] : undefined;
   const channelDirectory = page === 'Channels' && !selectedChannel;
-  const matchingChannels = channels.filter(channel => channel.name.toLowerCase().includes(search.trim().toLowerCase()));
+  const channelKinds = ['All', ...new Set(channels.map(channel => channel.kind))];
+  const matches = (value: string) => value.toLowerCase().includes(search.trim().toLowerCase());
+  const matchingChannels = channels.filter(channel =>
+    (channelKind === 'All' || channel.kind === channelKind)
+    && matches([channel.name, channel.description, ...channel.topics].join(' ')));
+  const matchingPlaylists = playlists.filter(playlist =>
+    matches([playlist.title, playlist.institution, playlist.topic, playlist.description].join(' ')));
+  const imageFor = (playlist: Playlist) => {
+    const first = byId(playlist.videoIds[0]);
+    return first ? thumb(first) : undefined;
+  };
+  const starterPlaylists = [
+    playlists.find(playlist => playlist.id === 'coding-grade-5') ?? playlists.find(playlist => playlist.title.toLowerCase().includes('scratch')),
+    playlists.find(playlist => playlist.id === 'build'),
+    playlists.find(playlist => playlist.id === 'life'),
+  ].filter((playlist): playlist is Playlist => Boolean(playlist));
+  const categoryVideoIds = new Set(lessons.filter(video => video.topic === activeCategory).map(video => video.id));
+  const categoryPlaylists = playlists.filter(playlist => playlist.videoIds.some(id => categoryVideoIds.has(id)));
+  const channelVideoIds = new Set(selectedChannel?.videos.map(video => video.id));
+  const channelPlaylists = playlists.filter(playlist => playlist.videoIds.some(id => channelVideoIds.has(id)));
+  const featuredCreators = ['cs50', 'science buddies', 'ted-ed'].flatMap(key => channels.filter(channel => channel.key === key));
   const allTopics = ['All', ...Object.keys(topicStyles), ...Array.from(new Set(lessons.map(l => l.topic))).filter(t => t && t !== 'All' && !Object.hasOwn(topicStyles, t))];
   const selectedPlaylist = playlists.find(p => p.id === activePlaylist);
   const playlistVideos = selectedPlaylist?.videoIds.map(byId).filter((l): l is Lesson => Boolean(l)) ?? [];
@@ -126,11 +154,32 @@ export default function Curio({ lessons: inputLessons, icons, playlists = [] }: 
   const filterCount = Number(lengthFilter !== 'all');
   const home = page === 'Discover' && !search && !filterCount && topic === 'All';
   const hero = featured[slide % Math.max(featured.length, 1)];
-  const goPage = (next: Page) => { setPage(next); setActiveChannel(null); setActivePlaylist(null); setActiveCategory(null); setShowFeed(false); setPlayingShort(null); setTopic('All'); setSearch(''); setLengthFilter('all'); setSlide(0); window.scrollTo(0, 0); };
+  const goPage = (next: Page) => { setPage(next); setChannelKind('All'); setActiveChannel(null); setActivePlaylist(null); setActiveCategory(null); setShowFeed(false); setPlayingShort(null); setTopic('All'); setSearch(''); setLengthFilter('all'); setSlide(0); window.scrollTo(0, 0); };
   const openChannel = (name: string) => {
     playerRef.current?.close();
     goPage('Channels');
     setActiveChannel(channelKey(name));
+  };
+  const openPlaylist = (id: string) => {
+    goPage('Playlists');
+    setActivePlaylist(id);
+  };
+  const openCategory = (name: string) => {
+    goPage('Categories');
+    setActiveCategory(name);
+  };
+  const openPath = (id: string) => {
+    if (id === 'shorts') {
+      goPage('Shorts');
+      setShowFeed(true);
+    } else if (id === 'projects') {
+      if (playlists.some(playlist => playlist.id === 'coding-grade-5')) openPlaylist('coding-grade-5');
+      else openCategory('Build & experiment');
+    } else if (id === 'courses') {
+      goPage('Playlists');
+    } else {
+      goPage('Channels');
+    }
   };
   const toggleSave = (id: string) => setStore(s => ({ ...s, saved: s.saved.includes(id) ? s.saved.filter(v => v !== id) : [id, ...s.saved] }));
   const openLesson = (lesson: Lesson) => {
@@ -143,6 +192,12 @@ export default function Curio({ lessons: inputLessons, icons, playlists = [] }: 
     return <button type="button" onClick={() => toggleSave(lesson.id)} className={`${big ? 'secondary' : 'save'} ${saved ? 'marked' : ''}`} aria-label={saved ? 'Remove from saved' : 'Save video'} title={saved ? 'Remove from saved' : 'Save video'}><Icon name="Bookmark" />{big && (saved ? 'Saved' : 'Save')}</button>;
   };
   const gridVideos = list.filter(video => !home || video.id !== hero?.id);
+  const Shelf = ({ title, items }: { title: string; items: Playlist[] }) => items.length > 0 && (
+    <section className="browse-shelf" aria-label={title}>
+      <div className="shelf-heading"><h2>{title}</h2><button onClick={() => goPage('Playlists')}>All playlists <Icon name="ChevronRight"/></button></div>
+      <PlaylistCards playlists={items} imageFor={imageFor} onOpen={openPlaylist}/>
+    </section>
+  );
   const sequence = page === 'Shorts' || page === 'Playlists' ? list : [];
   const currentIndex = current ? sequence.findIndex(l => l.id === current.id) : -1;
   const related = current ? lessons.filter(video => video.id !== current.id && video.topic === current.topic).slice(0, 3) : [];
@@ -154,6 +209,14 @@ export default function Curio({ lessons: inputLessons, icons, playlists = [] }: 
       <button id="random" title="Surprise me" aria-label="Surprise me" disabled={!(directory ? lessons.length : list.length)} onClick={() => { const pool = directory ? lessons : list; openLesson(pool[Math.floor(Math.random() * pool.length)]); }}><Icon name="Shuffle"/><span>Surprise me</span></button>
     </div></header>
     <main className="wrap">
+      {home && <>
+        <DiscoveryPaths onPick={openPath}/>
+        <Shelf title="Start with a playlist" items={starterPlaylists}/>
+        <section className="browse-shelf" aria-label="Meet a creator">
+          <div className="shelf-heading"><h2>Meet a creator</h2><button onClick={() => goPage('Channels')}>All channels <Icon name="ChevronRight"/></button></div>
+          <ChannelCards channels={featuredCreators} onOpen={openChannel} mode="grid"/>
+        </section>
+      </>}
       <section id="hero" aria-label="Featured videos">{home && hero && <>
         {hero.img === 'hole' && <img className="sky" src="/img/galaxy.jpg" alt=""/>}<img fetchPriority="high" className={`art ${hero.img || ''}`} src={thumb(hero)} alt=""/><div className="shade"/>
         <div className="copy"><div className="kicker"><Icon name="Sparkles"/>Featured pick</div><h1>{hero.title}</h1><div className="meta">{hero.channel} · <span><Icon name="Clock3"/> {duration(hero)}</span></div><div className="actions"><button className="primary" onClick={() => openLesson(hero)}><Icon name="Play"/> Watch now</button><Bookmark lesson={hero} big/></div></div>
@@ -164,43 +227,47 @@ export default function Curio({ lessons: inputLessons, icons, playlists = [] }: 
         <div className="directory-heading"><div className="kicker">EXPLORE BY SUBJECT</div><h1>Categories</h1><p>Find something new to learn, one topic at a time.</p></div>
         <div className="category-grid">{categories.filter(c => c.name.toLowerCase().includes(search.trim().toLowerCase())).map(({name, videos}) => {
           const [icon, color] = topicStyles[name] || ['BookOpen', '#ffc584'];
-          return <button key={name} className="category-card" onClick={() => { setActiveCategory(name); setSearch(''); setTopic('All'); }}>
+          return <button key={name} className="category-card" onClick={() => openCategory(name)}>
             <span className="category-icon" style={{color}}><Icon name={icon}/></span><strong>{name}</strong><span>{videos.length} {videos.length === 1 ? 'video' : 'videos'}</span><span className="directory-arrow"><Icon name="ChevronRight"/></span>
           </button>;
         })}</div>
         {!categories.some(c => c.name.toLowerCase().includes(search.trim().toLowerCase())) && <p className="empty">No categories match your search.</p>}
       </> : page === 'Playlists' && !selectedPlaylist ? <>
         <div className="directory-heading"><div className="kicker">GO DEEPER</div><h1>Playlists</h1><p>Follow a collection from the first video to the last.</p></div>
-        <div className="playlist-grid">{playlists.filter(p => [p.title,p.institution,p.topic,p.description].join(' ').toLowerCase().includes(search.trim().toLowerCase())).map(p => {
-          const videos = p.videoIds.map(byId).filter((l): l is Lesson => Boolean(l));
-          return <button key={p.id} className="playlist-card" onClick={() => { setActivePlaylist(p.id); setSearch(''); setTopic('All'); }}>
-            <div className="playlist-image">{videos[0] && <img src={thumb(videos[0])} alt="" loading="lazy" onError={e => { e.currentTarget.src = '/img/study.jpg'; }}/>}<span><Icon name="Play"/> {videos.length} videos</span></div>
-            <div className="playlist-copy"><div className="info">{p.topic}{p.institution ? ` · ${p.institution}` : ''}</div><h3>{p.title}</h3>{p.description && <p>{p.description}</p>}<span className="playlist-open">Explore playlist <Icon name="ChevronRight"/></span></div>
-          </button>;
-        })}</div>
-        {!playlists.some(p => [p.title,p.institution,p.topic,p.description].join(' ').toLowerCase().includes(search.trim().toLowerCase())) && <p className="empty">No playlists match your search.</p>}
+        {matchingPlaylists.some(p => p.institution) && <section className="browse-shelf">
+          <div className="shelf-heading"><h2>University courses</h2></div>
+          <PlaylistCards playlists={matchingPlaylists.filter(p => p.institution)} imageFor={imageFor} onOpen={openPlaylist}/>
+        </section>}
+        {matchingPlaylists.some(p => !p.institution) && <section className="browse-shelf">
+          <div className="shelf-heading"><h2>Topic collections</h2></div>
+          <PlaylistCards playlists={matchingPlaylists.filter(p => !p.institution)} imageFor={imageFor} onOpen={openPlaylist}/>
+        </section>}
+        {matchingPlaylists.length === 0 && <p className="empty">No playlists match your search.</p>}
       </> : channelDirectory ? <>
         <div className="sectionHead"><h1 className="channel-title">Channels</h1></div>
-        <div className="channel-grid">
-          {matchingChannels.map(({key, name, videos}) => <button key={key} className="channel-card" onClick={() => openChannel(name)}>
-            <img src={thumb(videos[0])} loading="lazy" alt="" onError={event => { if (videos[0].imported) event.currentTarget.src = '/img/study.jpg'; }}/>
-            <span className="channel-copy">
-              <strong>{name}</strong>
-              <small>{videos.length} {videos.length === 1 ? 'video' : 'videos'}</small>
-            </span>
-            <Icon name="ChevronRight"/>
-          </button>)}
-          {matchingChannels.length === 0 && <p className="empty">No channels match your search.</p>}
+        <div className="channel-controls">
+          <div className="channel-kinds" aria-label="Channel types">
+            {channelKinds.map(kind => <button key={kind} aria-pressed={channelKind === kind} onClick={() => setChannelKind(kind)}>{kind}</button>)}
+          </div>
+          <div className="channel-modes" aria-label="Channel layout">
+            <button aria-pressed={channelMode === 'grid'} onClick={() => setChannelMode('grid')}>Cards</button>
+            <button aria-pressed={channelMode === 'list'} onClick={() => setChannelMode('list')}>List</button>
+          </div>
         </div>
+        <ChannelCards channels={matchingChannels} onOpen={openChannel} mode={channelMode}/>
+        {matchingChannels.length === 0 && <p className="empty">No channels match your search.</p>}
       </> : <>
       {page === 'Categories' && activeCategory && <div className="channel-hero directory-detail"><button onClick={() => goPage('Categories')}><Icon name="ChevronLeft"/> All categories</button><h1 className="channel-title">{activeCategory}</h1><p>{lessons.filter(l => l.topic === activeCategory).length} videos to explore</p></div>}
+      {page === 'Categories' && activeCategory && !search && <Shelf title={`Playlists in ${activeCategory}`} items={categoryPlaylists}/> }
       {page === 'Playlists' && selectedPlaylist && <div className="channel-hero directory-detail"><button onClick={() => goPage('Playlists')}><Icon name="ChevronLeft"/> All playlists</button><div className="kicker">{selectedPlaylist.topic}{selectedPlaylist.institution ? ` · ${selectedPlaylist.institution}` : ''}</div><h1 className="channel-title">{selectedPlaylist.title}</h1>{selectedPlaylist.description && <p>{selectedPlaylist.description}</p>}<p>{playlistVideos.length} videos · Listed in playlist order</p>{selectedPlaylist.url && <a href={selectedPlaylist.url} target="_blank" rel="noopener noreferrer">Original YouTube playlist <Icon name="ArrowUpRight"/></a>}{playlistVideos.length > 0 && <button className="primary" onClick={() => openLesson(playlistVideos[0])}><Icon name="Play"/> Play first video</button>}</div>}
       {page === 'Channels' && selectedChannel && <div className="channel-hero">
         <button onClick={() => goPage('Channels')}><Icon name="ChevronLeft"/> All channels</button>
         <h1 className="channel-title">{selectedChannel.name}</h1>
-        <p>{selectedChannel.videos.length} {selectedChannel.videos.length === 1 ? 'video' : 'videos'} on Curio</p>
+        <p>{selectedChannel.description}</p>
+        <p>{selectedChannel.kind} · {selectedChannel.videos.length} {selectedChannel.videos.length === 1 ? 'video' : 'videos'} on Curio</p>
         {creatorUrl && <a className="secondary" href={creatorUrl} target="_blank" rel="noopener noreferrer">YouTube channel <Icon name="ArrowUpRight"/></a>}
       </div>}
+      {page === 'Channels' && selectedChannel && !search && <Shelf title="Playlists from this channel" items={channelPlaylists}/> }
       <div className="sectionHead"><h2>{search ? 'Search results' : ({ Discover: 'Explore videos', Shorts: 'Shorts', Categories: 'Videos', Playlists: 'Playlist videos', Channels: 'Videos', Saved: 'Saved videos', History: 'Watch history', Suggest: 'Suggest a link' })[page]}</h2><button id="filter" onClick={() => { setPendingLength(lengthFilter); filterRef.current?.showModal(); }}><Icon name="SlidersHorizontal"/>Filters{filterCount ? ` (${filterCount})` : ''}</button></div>
       {page === 'Shorts' && list.length > 0 && <div className="short-controls">
         <button className="secondary" onClick={() => setShowFeed(!showFeed)}>{showFeed ? 'Show grid' : 'Open Shorts feed'}</button>

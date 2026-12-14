@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import Curio, { type Lesson } from './Curio'
+import Curio, { type Lesson, type Playlist } from './Curio'
 
 const url = 'https://cdn.jsdelivr.net/gh/saitrogen/curio@main/app/imports.json'
 const sourceUrl = 'https://raw.githubusercontent.com/saitrogen/curio/main/app/imports.json'
@@ -22,14 +22,18 @@ export function importedLessons(rows: unknown, builtin: Lesson[]): Lesson[] {
     seen.add(id)
     const description = typeof row.description === 'string' ? row.description.slice(0, 600) : undefined
     const channelId = typeof row.channel_id === 'string' && /^UC[a-zA-Z0-9_-]{22}$/.test(row.channel_id) ? row.channel_id : undefined
-    videos.push({ id, title, channel, topic, short, description, channelId, imported: true, min: seconds ? seconds / 60 : null })
+    const collections = row.playlists && typeof row.playlists === 'object'
+      ? Object.fromEntries(Object.entries(row.playlists).filter(([key, position]) =>
+          /^[A-Za-z0-9_-]{10,80}$/.test(key) && Number.isSafeInteger(position) && Number(position) >= 0))
+      : undefined
+    videos.push({ id, title, channel, topic, short, description, channelId, collections: collections as Record<string, number> | undefined, imported: true, min: seconds ? seconds / 60 : null })
   }
   return videos
 }
 
-type Props = { builtin: Lesson[], snapshot: unknown, icons: Record<string, string> }
+type Props = { builtin: Lesson[], snapshot: unknown, icons: Record<string, string>, courses: Omit<Playlist, "videoIds">[] }
 
-export default function Library({ builtin, snapshot, icons }: Props) {
+export default function Library({ builtin, snapshot, icons, courses }: Props) {
   const [lessons, setLessons] = useState(() => [...builtin, ...importedLessons(snapshot, builtin)])
   useEffect(() => {
     // Only the live site follows the public catalog. Local builds and forks use their own copy.
@@ -64,5 +68,21 @@ export default function Library({ builtin, snapshot, icons }: Props) {
       .finally(() => clearTimeout(timer))
     return () => { clearTimeout(timer); controller.abort() }
   }, [builtin, snapshot])
-  return <Curio lessons={lessons} icons={icons} />
+  const playlists: Playlist[] = courses.map(course => ({
+    ...course,
+    videoIds: lessons.flatMap(video => {
+      const position = video.collections?.[course.id]
+      return position === undefined ? [] : [{ id: video.id, position }]
+    }).sort((a, b) => a.position - b.position).map(video => video.id),
+  })).filter(course => course.videoIds.length > 0)
+  const collections = [
+    { id: 'build', title: 'Build and experiment', topic: 'Hands-on', includes: ['Build & experiment'] },
+    { id: 'life', title: 'Useful things to know', topic: 'Everyday skills', includes: ['Life skills', 'Digital skills'] },
+    { id: 'space', title: 'Beyond Earth', topic: 'Space', includes: ['Space'] },
+  ]
+  for (const group of collections) {
+    const videoIds = lessons.filter(video => group.includes(video.topic)).map(video => video.id)
+    if (videoIds.length) playlists.push({ id: group.id, title: group.title, topic: group.topic, videoIds })
+  }
+  return <Curio lessons={lessons} icons={icons} playlists={playlists} />
 }

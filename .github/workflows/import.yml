@@ -2,7 +2,7 @@ name: Sync YouTube lessons
 on:
   push:
     branches: [main]
-    paths: [playlists.txt]
+    paths: [playlists.txt, courses.json]
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:

@@ -17,6 +17,7 @@ from urllib.request import urlopen
 ROOT = Path(__file__).resolve().parents[1]
 IMPORTS_PATH = ROOT / "app" / "imports.json"
 CATALOG_PATH = ROOT / "app" / "catalog.js"
+COURSE_PATH = ROOT / "courses.json"
 VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 PLAYLIST_ID_RE = re.compile(r"^[A-Za-z0-9_-]{10,80}$")
 ALLOWED_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"}
@@ -235,7 +236,8 @@ def _api_playlist_lessons(playlist_id: str, topic: str, api_key: str, limit: int
                 "topic": topic,
                 "short": seconds is not None and seconds <= 180,
             })
-    return lessons
+    by_id = {lesson["id"]: lesson for lesson in lessons}
+    return [by_id[video_id] for video_id in ids if video_id in by_id]
 
 
 def _api_channel_lessons(url: str, topic: str, api_key: str) -> list[dict]:
@@ -314,7 +316,7 @@ def _lesson(info: dict, topic: str, explicit_shorts: bool = False) -> dict:
     }
 
 
-def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "", api_key: str | None = None) -> list[dict]:
+def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "", api_key: str | None = None, collection: str | None = None) -> list[dict]:
     topic = topic.strip()
     if not topic or len(topic) > 80 or any(ord(c) < 32 for c in topic):
         raise ImportError("Topic must be 1–80 printable characters")
@@ -360,17 +362,22 @@ def import_lessons(topic: str, playlist_url: str = "", video_urls: str = "", api
                 candidates.append(_lesson(_run_ytdlp(canonical), topic, explicit_shorts))
 
     existing = _load_imports()
-    seen = _catalog_ids() | {row["id"] for row in existing}
+    by_id = {row["id"]: row for row in existing}
+    builtin = _catalog_ids()
     added = []
-    for row in candidates:
-        if row["id"] not in seen:
+    for position, row in enumerate(candidates):
+        video_id = row["id"]
+        if video_id in builtin:
+            continue
+        if video_id not in by_id:
             added.append(row)
-            seen.add(row["id"])
-    if added:
+            by_id[video_id] = row
+        if collection:
+            by_id[video_id].setdefault("playlists", {}).setdefault(collection, position)
+    if added or collection:
         IMPORTS_PATH.parent.mkdir(parents=True, exist_ok=True)
-        all_rows = existing + added
         with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=IMPORTS_PATH.parent, delete=False) as handle:
-            json.dump(all_rows, handle, ensure_ascii=False, indent=2)
+            json.dump(list(by_id.values()), handle, ensure_ascii=False, indent=2)
             handle.write("\n")
             temp_path = Path(handle.name)
         temp_path.replace(IMPORTS_PATH)
@@ -401,6 +408,16 @@ def sync(source: Path = ROOT / "playlists.txt") -> int:
                         import_lessons(topic, video_urls=link, api_key=api_key)
                 except ImportError as exc:
                     raise ImportError(f"playlists.txt line {number}: {exc}") from exc
+            if source == ROOT / "playlists.txt" and COURSE_PATH.exists():
+                for course in json.loads(COURSE_PATH.read_text(encoding="utf-8")):
+                    kind, canonical, _ = validate_url(course["url"])
+                    if kind != "playlist":
+                        raise ImportError(f"Expected a playlist URL for {course['title']}")
+                    key = parse_qs(urlsplit(canonical).query)["list"][0]
+                    try:
+                        import_lessons(course["topic"], playlist_url=canonical, api_key=api_key, collection=key)
+                    except ImportError as exc:
+                        raise ImportError(f"Course {course['title']}: {exc}") from exc
             count = len(_load_imports())
             IMPORTS_PATH.replace(target)
             return count

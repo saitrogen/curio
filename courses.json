@@ -1,0 +1,72 @@
+[
+  {
+    "title": "CS50x: Introduction to Computer Science",
+    "institution": "Harvard University",
+    "topic": "Computer science",
+    "description": "Start with computational thinking and work through programming, data structures, and web development.",
+    "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6"
+  },
+  {
+    "title": "CS50’s Introduction to Programming with Scratch",
+    "institution": "Harvard University",
+    "topic": "Computer science",
+    "description": "Create interactive projects while learning the basics of visual programming.",
+    "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T382zj9BoaP-7Nu7w9t_QDZx5"
+  },
+  {
+    "title": "CS50’s Introduction to Programming with Python",
+    "institution": "Harvard University",
+    "topic": "Computer science",
+    "description": "Learn Python through functions, loops, testing, and practical exercises.",
+    "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V"
+  },
+  {
+    "title": "CS50’s Web Programming with Python and JavaScript",
+    "institution": "Harvard University",
+    "topic": "Computer science",
+    "description": "Build web applications after getting comfortable with programming fundamentals.",
+    "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T380xvFSUmToMMzERZ3qB5Ueu"
+  },
+  {
+    "title": "Linear Algebra",
+    "institution": "MIT OpenCourseWare",
+    "topic": "Math",
+    "description": "Gilbert Strang’s lecture series on matrices, vector spaces, eigenvalues, and linear transformations.",
+    "url": "https://www.youtube.com/playlist?list=PL49CF3715CB9EF31D"
+  },
+  {
+    "title": "Introduction to Computer Science and Programming in Python",
+    "institution": "MIT OpenCourseWare",
+    "topic": "Computer science",
+    "description": "An introduction to programming and computational thinking with Python.",
+    "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA"
+  },
+  {
+    "title": "Introduction to Algorithms",
+    "institution": "MIT OpenCourseWare",
+    "topic": "Computer science",
+    "description": "Study data structures and techniques for designing and analyzing algorithms.",
+    "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp"
+  },
+  {
+    "title": "Single Variable Calculus",
+    "institution": "MIT OpenCourseWare",
+    "topic": "Math",
+    "description": "Work through differentiation, integration and their applications with MIT lectures.",
+    "url": "https://www.youtube.com/playlist?list=PL590CCC2BC5AF3BC1"
+  },
+  {
+    "title": "Introduction to Psychology",
+    "institution": "Open Yale Courses",
+    "topic": "Psychology",
+    "description": "Explore how people think, perceive, learn, and behave with Paul Bloom.",
+    "url": "https://www.youtube.com/playlist?list=PL6A08EB4EEFF3E91F"
+  },
+  {
+    "title": "Machine Learning (CS229)",
+    "institution": "Stanford University",
+    "topic": "Computer science",
+    "description": "An advanced course on supervised learning, models and generalization.",
+    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU"
+  }
+]

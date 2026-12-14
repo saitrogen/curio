@@ -70,3 +70,22 @@ NASA’s Goddard Space Flight Center / Jeremy Schnittman supplied the [black hol
 - [art](https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5)
 - [market](https://images.unsplash.com/photo-1488459716781-31db52582fe9)
 - [money](https://images.unsplash.com/photo-1579621970563-ebec7560ff3e)
+
+## Course playlists
+
+`courses.json` lists official university playlists. Add a public YouTube playlist URL, title, institution, subject, and description. The sync stores playlist positions alongside deduplicated video metadata. Playlists use the order from YouTube. Inaccessible and non-embeddable videos are omitted. CS50 and other university collections contain introductory and advanced material for older learners.
+
+## Review community suggestions
+
+The Suggest a link page sends a public YouTube URL to the `curio-suggestions` Cloudflare Worker. One Durable Object stores canonical links and counts. It uses a daily, salted hash to limit repeat requests from a network and does not store raw IP addresses or require an account. These counts indicate requests, not verified individual people. Suggestions are separate from the published catalog.
+
+In Cloudflare, open **Workers & Pages → curio-suggestions → Settings → Variables and Secrets**. Add a long random secret named `REVIEW_TOKEN`. The review endpoint rejects requests without this token. To retrieve the ranked queue in Bash, read the token without echoing it and send it as a bearer header.
+
+```bash
+read -rs CURIO_REVIEW_TOKEN
+printf 'Authorization: Bearer %s\n' "$CURIO_REVIEW_TOKEN" |
+  curl --fail --silent --show-error -H @- https://curio-suggestions.ashiquvava381.workers.dev/review
+unset CURIO_REVIEW_TOKEN
+```
+
+Review the source and add approved links to `playlists.txt` or `courses.json`. The normal GitHub sync publishes the approved content.
